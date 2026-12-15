@@ -1,0 +1,93 @@
+{
+  "siteName": "বাংলা সংবাদ পোর্টাল",
+  "siteNameEnglish": "Bangla News Portal",
+  "siteTagline": "সবার আগে সব খবর — প্রতিদিন ভোর ৫টা ও প্রতি ঘণ্টায় স্বয়ংক্রিয় আপডেট",
+  "breakingLabel": "ব্রেকিং নিউজ",
+  "maxArticles": 60,
+  "maxPerFeed": 12,
+  "fetchOgImages": true,
+  "categories": [
+    { "id": "all", "label": "সব খবর" },
+    { "id": "west-bengal", "label": "পশ্চিমবঙ্গ" },
+    { "id": "india", "label": "ভারত" },
+    { "id": "world", "label": "বিশ্ব" },
+    { "id": "sports", "label": "খেলা" },
+    { "id": "entertainment", "label": "বিনোদন" },
+    { "id": "business-tech", "label": "ব্যবসা ও প্রযুক্তি" }
+  ],
+  "preferredSources": [
+    "Anandabazar",
+    "আনন্দবাজার",
+    "Bartaman",
+    "বর্তমান",
+    "Sangbad Pratidin",
+    "সংবাদ প্রতিদিন",
+    "Ei Samay",
+    "এই সময়",
+    "ABP Ananda",
+    "এবিপি আনন্দ",
+    "Zee 24 Ghanta",
+    "২৪ ঘণ্টা",
+    "Hindustan Times Bangla",
+    "TV9 Bangla",
+    "News18 Bangla",
+    "BBC News বাংলা"
+  ],
+  "feeds": [
+    {
+      "name": "আনন্দবাজার পত্রিকা",
+      "category": "west-bengal",
+      "url": "https://news.google.com/rss/search?q=site:anandabazar.com&hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "বর্তমান পত্রিকা",
+      "category": "west-bengal",
+      "url": "https://news.google.com/rss/search?q=site:bartamanpatrika.com&hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "সংবাদ প্রতিদিন",
+      "category": "west-bengal",
+      "url": "https://news.google.com/rss/search?q=site:sangbadpratidin.in&hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "এই সময়",
+      "category": "west-bengal",
+      "url": "https://news.google.com/rss/search?q=site:eisamay.com&hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "এবিপি আনন্দ",
+      "category": "west-bengal",
+      "url": "https://news.google.com/rss/search?q=site:bengali.abplive.com&hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "পশ্চিমবঙ্গ ও কলকাতা",
+      "category": "west-bengal",
+      "url": "https://news.google.com/rss/search?q=পশ্চিমবঙ্গ+কলকাতা+খবর&hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "ভারত জাতীয় সংবাদ",
+      "category": "india",
+      "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "আন্তর্জাতিক সংবাদ",
+      "category": "world",
+      "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "খেলাধুলা",
+      "category": "sports",
+      "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "বিনোদন",
+      "category": "entertainment",
+      "url": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=bn&gl=IN&ceid=IN:bn"
+    },
+    {
+      "name": "ব্যবসা ও প্রযুক্তি",
+      "category": "business-tech",
+      "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=bn&gl=IN&ceid=IN:bn"
+    }
+  ]
+}

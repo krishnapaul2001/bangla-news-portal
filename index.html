@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>বাংলা সংবাদ পোর্টাল — সবার আগে সব খবর</title>
+  <meta name="description" content="আনন্দবাজার, বর্তমান, সংবাদ প্রতিদিন, এই সময়, এবিপি আনন্দ সহ সব শীর্ষ বাংলা সংবাদপত্রের খবর এক জায়গায় — প্রতিদিন ভোর ৫টা ও প্রতি ঘণ্টায় স্বয়ংক্রিয় আপডেট।" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="বাংলা সংবাদ পোর্টাল — সবার আগে সব খবর" />
+  <meta property="og:description" content="আনন্দবাজার, বর্তমান, সংবাদ প্রতিদিন, এই সময়, এবিপি আনন্দ সহ সব বাংলা সংবাদপত্রের তাজা খবর এক জায়গায়।" />
+  <meta property="og:image" content="assets/west-bengal.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="live-status">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>স্বয়ংক্রিয় আপডেট: প্রতিদিন ভোর ৫টা ও প্রতি ঘণ্টায়</span>
+        </span>
+        <span class="divider" aria-hidden="true">|</span>
+        <span id="bengali-date" class="date-label">আজকের সংবাদ</span>
+      </div>
+      <div class="utility-right">
+        <span id="last-updated-badge" class="updated-pill">আপডেট লোড হচ্ছে...</span>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="ডার্ক বা লাইট মোড পরিবর্তন করুন" title="থিম পরিবর্তন">
+          <span id="theme-icon">🌙</span>
+          <span id="theme-label">ডার্ক মোড</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Masthead -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand-block">
+        <a href="#" class="brand-link" id="brand-home">
+          <span class="brand-emblem" aria-hidden="true">সংবাদ</span>
+          <div class="brand-text">
+            <h1 id="site-title" class="site-title">বাংলা সংবাদ পোর্টাল</h1>
+            <p id="site-tagline" class="site-tagline">সবার আগে সব খবর — প্রতিদিন ভোর ৫টা ও প্রতি ঘণ্টায় স্বয়ংক্রিয় আপডেট</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="search-wrapper">
+        <label for="search-input" class="sr-only">খবর খুঁজুন</label>
+        <input
+          id="search-input"
+          class="search-input"
+          type="search"
+          placeholder="খবর বা পত্রিকার নাম খুঁজুন..."
+          autocomplete="off"
+        />
+        <span class="search-icon" aria-hidden="true">🔍</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Red Breaking News Bar -->
+  <section class="breaking-bar" aria-label="ব্রেকিং নিউজ">
+    <div class="container breaking-inner">
+      <div class="breaking-badge">
+        <span class="breaking-dot" aria-hidden="true"></span>
+        <span id="breaking-label">ব্রেকিং নিউজ</span>
+      </div>
+      <div class="ticker-viewport">
+        <div id="breaking-track" class="ticker-track">
+          <span class="ticker-item">সর্বশেষ খবর লোড হচ্ছে...</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Category Navigation -->
+  <nav class="category-nav" aria-label="সংবাদের বিভাগ">
+    <div class="container nav-inner">
+      <div id="category-tabs" class="category-tabs" role="tablist"></div>
+    </div>
+  </nav>
+
+  <!-- Main Editorial Content -->
+  <main class="container main-content">
+    <!-- Newspaper Source Filter Bar -->
+    <section class="source-bar" aria-label="সংবাদপত্র অনুযায়ী ফিল্টার">
+      <div class="source-bar-header">
+        <span class="source-bar-title">সংবাদপত্র বেছে নিন:</span>
+        <span id="article-count" class="article-count">০টি খবর</span>
+      </div>
+      <div id="source-pills" class="source-pills"></div>
+    </section>
+
+    <!-- Hero Section: Large Photo + Top Stories Sidebar -->
+    <section id="hero-section" class="hero-section" aria-label="প্রধান সংবাদ">
+      <article id="hero-card" class="hero-card">
+        <!-- Populated dynamically -->
+      </article>
+
+      <aside class="top-stories-panel" aria-label="সর্বশেষ শীর্ষ খবর">
+        <div class="panel-header">
+          <h2 class="panel-title">শীর্ষ ও সর্বশেষ</h2>
+          <span class="panel-badge">LIVE</span>
+        </div>
+        <div id="top-stories-list" class="top-stories-list">
+          <!-- Populated dynamically -->
+        </div>
+      </aside>
+    </section>
+
+    <!-- Section Header -->
+    <div class="grid-header">
+      <h2 id="grid-heading" class="grid-heading">সকল সংবাদ কার্ড</h2>
+      <div class="grid-line" aria-hidden="true"></div>
+    </div>
+
+    <!-- News Cards Grid -->
+    <section id="news-grid" class="news-grid" aria-label="সংবাদ তালিকা">
+      <!-- Populated dynamically -->
+    </section>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="empty-state hidden">
+      <p class="empty-title">এই বিভাগে বা সার্চে কোনো খবর পাওয়া যায়নি।</p>
+      <button id="reset-filters-btn" class="btn-primary" type="button">সব খবর দেখুন</button>
+    </div>
+  </main>
+
+  <!-- Quick Preview Modal -->
+  <div id="article-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button id="modal-close" class="modal-close" type="button" aria-label="বন্ধ করুন">✕</button>
+      <div id="modal-media" class="modal-media"></div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span id="modal-source" class="source-chip"></span>
+          <span id="modal-category" class="category-chip"></span>
+          <span id="modal-time" class="time-text"></span>
+        </div>
+        <h2 id="modal-title" class="modal-title"></h2>
+        <p id="modal-summary" class="modal-summary"></p>
+        <div class="modal-actions">
+          <a id="modal-read-link" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+            মূল পত্রিকায় সম্পূর্ণ খবর পড়ুন ↗
+          </a>
+          <button id="modal-share-btn" class="btn-secondary" type="button">লিঙ্ক কপি করুন</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3 id="footer-site-name">বাংলা সংবাদ পোর্টাল</h3>
+        <p>
+          এটি একটি স্বয়ংক্রিয় বাংলা সংবাদ এগ্রিগেটর পোর্টাল। আনন্দবাজার, বর্তমান, সংবাদ প্রতিদিন, এই সময়, এবিপি আনন্দ সহ বিভিন্ন শীর্ষ সংবাদপত্রের পাবলিক গুগল নিউজ / RSS ফিড থেকে শিরোনাম ও সংক্ষিপ্তসার সংগ্রহ করে মূল সংবাদপত্রের লিঙ্কসহ প্রদর্শন করা হয়।
+        </p>
+      </div>
+      <div class="footer-meta">
+        <p><strong>অটো-আপডেট সময়সূচী:</strong> প্রতিদিন ভোর ৫:০০টা ও প্রতি ১ ঘণ্টায়</p>
+        <p id="footer-updated">সর্বশেষ আপডেট: --</p>
+        <p class="copyright-note">সকল খবরের স্বত্ব ও কপিরাইট মূল প্রকাশক সংবাদপত্রের অধীন।</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="data/starter-fallback.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
