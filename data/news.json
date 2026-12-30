@@ -1,96 +1,460 @@
 {
-  "updatedAt": "2026-12-30T02:02:24.976030+00:00",
-  "updatedAtIST": "30 Dec 2026, 07:32 AM IST",
+  "updatedAt": "2026-12-30T09:40:44.910643+00:00",
+  "updatedAtIST": "30 Dec 2026, 03:10 PM IST",
   "totalCount": 60,
   "sources": [
     "AIMA Media",
     "AajTak Bangla",
+    "Aajkaal",
     "Aaro Ananda",
-    "Asianet News Bangla",
     "ETV Bharat",
-    "India Hood Bangla",
-    "Indian Express Bengali",
+    "Ei Muhurte",
+    "Hindustan Times",
+    "India Hood",
     "News18 Bengali",
     "TV9 বাংলা",
+    "Tech Gup",
     "Techzoom.TV",
-    "हिन्दुस्थान समाचार",
+    "TheWall",
+    "news.lavx.hu",
     "আনন্দবাজার",
     "এই সময়",
     "এবিপি আনন্দ",
     "প্রথম আলো",
-    "বাণিজ্য প্রতিদিন",
-    "সংবাদ প্রতিদিন",
-    "懂球帝"
+    "সংবাদ প্রতিদিন"
   ],
   "breaking": [
     {
-      "id": "6b1ab82004d7",
-      "title": "জনবহুল এলাকায় বেআইনি গ্যাসের গুদামে আগুন, আতঙ্ক",
-      "source": "আনন্দবাজার",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUVONEFRQzd5dWQtb1BxeDhrWm4tNHhWMDFOQXk1ZGJzbkhRaG43cDd5aWdCbVFYTkNOM2IzUjljUWVXSEY2cHVKblB3S21ualJxX2k5d1JMZndvOGtlR1dWbkNGY1VUb1YxbXZ6cm9QVlNKMHc4UGg0VWMxWms1cy00NHNkRWxDdkZYdHlyb09RLWtrbERIXzFR0gGaAUFVX3lxTE1VRU40QVFDN3l1ZC1vUHF4OGtabi00eFYwMU5BeTVkYnNuSFFobjdwN3lpZ0JtUVhOQ04zYjNSOWNRZVdIRjZwdUpuUHdLbW5qUnFfaTl3Ukxmd284a2VHV1ZuQ0ZjVVRvVjFtdnpyb1BWU0owdzhQaDRVYzFaazVzLTQ0c2RFbEN2Rlh0eXJvT1Eta2tsREhfMVE?oc=5",
-      "category": "india"
+      "id": "10abaab08d3b",
+      "title": "‘ঈশ্বরের কাছে প্রার্থনা করব’, সোনু নিগমের পরে এ বার সিউড়ির সুমনকে মুম্বইয়ে আমন্ত্রণ অনুপ জলোটার",
+      "source": "এই সময়",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbGZZb3RuYm0yY0hjN1dfcXFKSU9jRVhZMUFIeUVQeXJBSzZMTjV5aTlxMlZOZEw5Rm83VUpicnFpSEU0Vk44RUozZnQyRXpFT3VBWkMzWkJwbnMtWk9pdlhtR0R0ME9kbGZsVVVZZzJSUUpIYWdfdUhvR2N3eVd1SnlZc2JoM1FsS2hKamxnZjY1Rm03WWhIdjI5elZvU244Ump1SHRSVUtCaVRNT0xQN2pZLUV4VEJTMG9fbFNfeWlEMV9JS2Q4bGFMT0dFRzNXaXfSAd8BQVVfeXFMTURDMGtseXh2RDFmdklUcXh2cnJxQk1tSnR0eUFhcjhFRUQ0TVFSYVZwZHFPUF9TVmZJb2tGcTZTR2pISjIyTmMyS0M3SDNqRDRkeTNkajJzb2tic0xWUU5MY3o0Vmotc3JpMGk1QkRuQUt3YV9lc2RBSUVjaTdXTEl1Sk53eWdIeGYxUXFzOWJ2Wm5wZmVuQ1pJbkFoQW1ubnhQYloyd21hU3UwLUt3RFZmazM2cXBtTmc0cmNFOHdJV3ZTMWlCU3JvOGJjbFI4NGZzakRsM1JwM2pRMjBDYw?oc=5",
+      "category": "entertainment"
     },
     {
-      "id": "855a869d1337",
-      "title": "Crime News: পানীয়তে মাদক মিশিয়ে তরুণীকে ধর্ষণের অভিযোগ! পার্সিয়ান বিড়ালের টোপ, কলকাতায় গ্রেফতার ২৪ বছরের যুবক",
-      "source": "News18 Bengali",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmp1Z25TOXBDelZWWDRpa2VCaVJRZzFlQmZnLTNTbTJJYkZEZDl3ZlZaaWpNY2lZRW4tX2o0LWhpcnp6M2xLekxiTzJGT3VCb0Z0ZS1CcnZhSS1HdWJjM1lRWjZLdDJScmppd2JHX3drd0paTFhWaDV1SkRGaFNpRDF1czF4cWNhVUJtaDhXQkFqa3lDVXhpWGMxUGJYU3BTMUhTXzBvdWxYc0VxMmd1bTVQcElzdFVJY0RzWUJrZGVrdUFLcEpLVVpYaEhKMGVmQnNIUndhZVhFVDQ?oc=5",
-      "category": "west-bengal"
-    },
-    {
-      "id": "52acbd7eeb42",
-      "title": "Kolkata Municipal Corporation: কলকাতার রাস্তা-ফুটপাথে আর শুকনো যাবে না জামাকাপড়! কড়া পদক্ষেপ পুরসভা-পুলিশের, শুরু যৌথ অভিযান",
-      "source": "News18 Bengali",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa20zX252cVlLZGd0VkstN2wyY2FhbVdvcmd1bVY0SkJreUt0SWlaTUNhNU8wYXFnanIyUVpGcTN0WGJnamo3alhEOWJFY2lTR3VPcjdhTFZOaVBvSnF4RUtYeTZpQlFudFBzWGoyVnpqa2tMcU5tS1VJaWVvdEZYbTBUSTRhNmtJQzdCNWNDQm9Zb3NQd0FtaTZPc2I1TUdJNjhzUWhCS3l1aHpRV215Wlg1WQ?oc=5",
-      "category": "west-bengal"
-    },
-    {
-      "id": "0b3fdac2c356",
-      "title": "গিল অস্ট্রেলিয়াকে হাল্কা ভাবে নিয়ো না: সৌরভ",
-      "source": "আনন্দবাজার",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaTRWYWhYYTdOQllZZkExZ29XY2ZXdEVzODQwNENjQnZSNmVJZGZWMHp6dGdVMFI0eHhtTC1qTmVsX0NwTHA1em1VREZ6Q2N3VTN0WVJZdUx1OHlwZnBzMFhRUnc1WWg1ZHc3S2djbnBZd0dOcy1ubnlZQlJNczRNNTdEZ0RFeGh6YUlXb21WU1lRSXJoa0hqaEhuQjhDOXQ4X2o5VUJYNkdDQkJobF9BcnVrZWctWkVnemtFTllmNE5kSFU?oc=5",
-      "category": "sports"
-    },
-    {
-      "id": "ecbd4eb50578",
-      "title": "আজকের দিন মকর রাশি- ২৯ ডিসেম্বর, ২০২৬",
-      "source": "আনন্দবাজার",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczhzb3Z1QjloSk14TTV0eTJTT3pxOFd2UW5WSzlnTUs4ZWRaYmd2aVd5anRKcTdhcFhieTFMdkc5THhfYXhQTUYxcGVYSjc3X1B2X29UWjRZcHJ6U0hmUXlab1JGVXpmRXRoOVhSOF94dk5WZVcweEZ5MldPcTdYQm5kMUhfRERPTDdPN1hQV1ZXSzlrb2VrM0VIQ0J3UmkyUllPbWk3LXpzdkwwNVVBaFpMZ9IBuAFBVV95cUxQZzdxTTZ1SU1KbHA5a1dxcEdfNUR1Mzh0cFBibl9rS0xmYnVGM0kyZDUwd3k1cjlOdFRaRU9wMlcxdGwxYVcxdXQycWx3ajYxOHE0bkJZQjc1dTlkLURpMGZGZzlKa3VRZnJjcl9DYzFaOUJpU3NBbjh6UlZPcmplb3RZdElxWWpGeldwa0h0ZzZicXBUR0ZxWDVFVkRsRW13VlRYVWVuM3Vkd1lUUm9Vby1yM3JrSmh5?oc=5",
-      "category": "west-bengal"
-    },
-    {
-      "id": "1b690aa0bfa0",
-      "title": "বিরাটের পর ইরফান পাঠান, ভিড়ের মাঝে ৪০ সেকেন্ড নিখোঁজ ছিল ছোট ছেলে সুলেমান",
-      "source": "Aaro Ananda",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVpxM1RYU0ZteERDUXhNWGlIczU2T0FKQzBVWXlXczdyNEx0aEI3UlduNGtwUXBLbV9hMVZiYnJ6Skk3WEFQWDlMa0Q0cWlWY2p2MGEwQUdSc0MxMk5OSndHeElBM0pYU2tfdU05VzNqdm9HZDRXSkU2SzFBNTNYVHZUMEQ5RFRpMEI3RkIyb2ZVTThWYXpRYVJXSUVXdkdndXRGaVVVeDhZQ2lYaVlIYTFB?oc=5",
-      "category": "sports"
-    },
-    {
-      "id": "848411efe2a4",
-      "title": "মুখ ফেরাচ্ছে বন্ধুরা! রাশিয়া-চিনের দাবিতে বিশেষ বৈঠকে রাষ্ট্রপুঞ্জ, কিউবা নিয়ে ট্রাম্পের উপর চাপ বাড়ালেন ৯৫ বছরের কাস্ত্রোও",
-      "source": "আনন্দবাজার",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUo1LW1kWV8zbG1hWk85VFZNSjl1Y20xeXBka2lrRklCZ2dSMFdLU0xaOXBqZ0VoNXhQbW1YVUdkLXlTVlJVNEJTWFV0cXRHbjltNmZHaEwtcUxRNkNkb0hnSlA2RW1TemJsVXlRNjloYnh6OHRhaDBNYmNhakJiMEozXzU3dXZKUFpwbmJTV2NWTk92bXZRX2JKSkR5Z2JvSFA4RU9TZUhFNzR1STRreFdwdjFXU19rb3NXbGNnT3BERW1heXdudHJJcVd6X2xmVTFMbTlRVF9EbEdoZ1Q4Y05xV3VfZHN6bWZxUkJON1c0bWFWeG9LbnVXdkdjQdIBgwJBVV95cUxORG42U2NscEhDc2h0QngxcDJMV1JVNThCQ0JPQ0xCZ1JONGJ0MEZIM3EtU2N2clg1ZURpZnBzUThWSkczVkltdzVMWks3Zmt3VU51RjdXWm1RVFFfQ0szSWxORmRZNG9ac25ObmpnQ1g1RkpWSWZEcEJnTE9xTUJSMklrX2ROaG5pZEUzTWp6NDk0OHJsXzg5Y0lQZmxyN1pjWm50VXVobDMwWjhKSjRBa0dfZXZRbkhtNGh3SmRsakJMLUtNVkVYY05xNktrX0xfQTk1TVVZRGZwYkdDQ2RLRm55b0lfTEkzRnBHZ2ItWXlDNHl4MEtjS3JaWVp3Z2gwaV9F?oc=5",
+      "id": "7b16a817588f",
+      "title": "কাঁটাতার কেটে ঢোকার চেষ্টা! কোচবিহারে বিএসএফের গুলিতে মৃত্যু বাংলাদেশি অনুপ্রবেশকারীর",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1M4RFVqeURkOXh5TUFIT05aeDNfdzVvQWg0dEprdHFrNklvR3l4QllRbWQzZU0wM1dBRGJ0TTM4cmh4VXR2Wm0wcmgwOW1BUTNuTWhuakk3TXJxNXQzS29icERQd0JUSS04NE1WZmJqZTRzM0QtSXMyMzBiVzBybG0zZ19iTmNzQmdZMzUyZEs5VWJ2ZjRZRzNRUDhMVm9jOVU3VjNxNkhJejE1dWVj0gG3AUFVX3lxTE1Uc2o2UE1oXzBvRHZxdm1mMHA3WVhGd3RCN3lyQTEzNmZxOVNuZmRhdW9zMHNoLVk3RjltdHRTNkJrVWtWeElYNU9WN2dSUDg3Ny10NjFpS29DNy1sYTE0aUo1LUNYYXcyWEQwZnVQelNTTlo2UkZvdV9JeDVrTmpla0NHcjJaMkNRbnB1dHJTeXBKLVA1MHZocGdzWDMwd1dmaTduSng4VVV3NTgtNUhJMkRoeXlSNA?oc=5",
       "category": "world"
     },
     {
-      "id": "a7f2d7f5c032",
-      "title": "আজকের দিন মেষ রাশি- ৩০ ডিসেম্বর, ২০২৬",
-      "source": "আনন্দবাজার",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkd2MHN3U2p0MldKeU5yb1QzSXprZDkzV0VtRFVjeFRiNVhWclFZdjlBLU8xMGFTOURiYzdKZ0M0VEJ4YTE3V25MSVdXN0tZalhlamE2QlNCLS1XZ3U2Y1ZFZXN6bzRJT0VSaHFobTNpTnZETlQ1TzNlYnJOVHpjSmZlMmN3MXNqcjVRNDI3UUdxRjZvcWo3LTdrMmYycUFLdEpmTEtaYjBNckNj0gGyAUFVX3lxTE50ZVBSYzZ1UlJvS2h6MThXQmdkTUY5SWlUZlpnc1pGZC1SWlZWSWtLTkJaQ3JNNjQwcElJQW41M0VSc1dxTmRMWGpjNHVZbDFVV2R2QWt3amN6MTgtT2hpZjlTazZpbU5Lb1A3a2E0cnJhLTJlRmRFYW9BSG1ZbmRhTVM4MXZVOGVkVWtzMngzVXVRZUpMcGpTbDlVdlNfRFFEY09rSXpYaVBEWjZGN09BUmc?oc=5",
+      "id": "16e63cc2e47c",
+      "title": "ছুটি কাটাতে গিয়ে বিপত্তি! ট্রাম্পের পাতা ‘ফাঁদে’ থাইল্যান্ডে ‘বন্দি’ ইরানি সেনাকর্মীর দল",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc1pNTmMteDE0R3hkbEZLaVpvNmNPc1dPWXpyVlVKXzl1N280UFRJTlN2NjQxNEdJMHdFZ2djdUU2OFFIbFJfcUljQWVfR3B3QWNkaTJObW5qaXg3V1Q2ZFNEdVB1MElCcFdyeFhMNGxmaTJnSUNRcU10OUlVbVhaLXFNRjJoMTdVMXp4RnkxZnRaWk9tdUQ3MDNGZ1hLWVRiX21TMHg1a1gtcmdCcTdybl91ZnpZWkxGX3NVTXV0dFZjd9IBygFBVV95cUxPWEJlZUdXRmptM2FCUktIRU5KV3FxOW5BaWxRc3JsMFVrZkdJMDFRMkRBMzBwQ1RwbHZQWkN6ZEh5djRVYjhPMDQ4dHpjY3BBM0lxUFRDWThHVUlYWFRGOEd1aTNWSzNQSVJ1TXJZV3lFSlBNNWYzaGJhT3dqV2VSLUk4cWdzM2pNMFBpMXNBdi1PNG04WVNnbVQ4N3A5TmdJUHlrWXAtQjRmSExJaTkwcXp2cW5LcW96a2xUei10SURKV29LVEl2a1RB?oc=5",
+      "category": "world"
+    },
+    {
+      "id": "1c2477c37bf1",
+      "title": "Gold Price Today: বছর শেষের আগে দাম কমল সোনার, প্রায় ৪ হাজার টাকা কমেছে রূপোর দামও",
+      "source": "এবিপি আনন্দ",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa09rM3ZJTVRYWXdxeWxsWUNyTUw5N182SjVDUmhzZ29uSGZuNm9nSjZBbnk1MDVhcWpKcXV1QmFUTldEa01VTjl5ZHMyY2xlV28yWmxyNFIzWEZzeTlLdGR1U1ZRdENvLXl6dllQdGwxVlJHM2NDS1Q0Y2stelRwaFM1TjdVUzlDWXJNOXBBMHVaZUJwc0o4cy1LMVZUZWVQWkpONGpVdVQ1Wm1lelVTaTJzVUUwT2dHdDBNQzFfdzdTYnNLajBtVnhFZ1lmZE13YUdNTzRLOVlBVXlFMW1kWmVZVEs0NndMTVdfRGhlYzlHMEpkVnfSAfsBQVVfeXFMTVpQUGlqSngyRlp0bDhXTkxiazZVdXNlZm5QOHhvemZvalVDMWR6S2lPVWp5ZkEwNEdCZWhzZWZFakU2cHpsLVRxLTVrNG8yTktndnM5TWcyb0RSbUx5VDJOaTNBc3J1el9hRVdrT3FPWUEzX1FOVFFncUtrd2VGUUVyUjFreFMtQV9JNGYyTjhpRTdyWlV5RzNZVWRkSFdSRDBGdzRrTldFWFR2SDhndDZXSnd0RjFqR01jNHRHeWx0YzVmbmlNT0c0aF9BOTRZcEpNVEp1WE5pZ2JXTnJKYlQzS3ZNeDlLakRvLU8wY0tiV1F3bld4TzZJaFU?oc=5",
+      "category": "world"
+    },
+    {
+      "id": "0761c4eb89a2",
+      "title": "Anirban Chakrabarti: কমার্শিয়াল হিরো হওয়া সহজ নয়, তবে কিছু ক্ষেত্রে চরিত্রাভিনেতাদেরই প্রয়োজন,",
+      "source": "এবিপি আনন্দ",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdUhOSHRVcXBERE54eFE3Ylo5cUZCazJoVXQ1QVlBR00xWm5sZ09vUVZFMTBoRC1JOWp0QjhnbEtaaEFlNEZIYjhycTZjMDEtWVBrOW9mM1hXUFFWRjJsRTBfWTBQOUl6Z1BCclc2ZEhOck1NNDItbnJyUVp1ZlhtNFhNbXZYb0tZQ2U2U0N6cVBCRGwwYmU4eTBuLWJOS2xsa1lmX2FybmkzcTlmVHp3YW10OVQyc2pybHB3eEhtaHhFVzNnVWJLQkNkbURrNWU2TnktRlZBTl9XcnR1M2NKZTlmcVZTVmlyN0pnZEhn0gHzAUFVX3lxTE1uTTNPOHVTZU1lanVRUERPME10NHowOUdYXzE3Q1RQNWw4NVpyclBSLVNZYzY1UzlvUTBQNDJic1NzWFJCRHVlMy1xRzRYV0tiQ0hmcENJdjVibUtra3hNZWJ0amttZnVRcFktbFFkaVVibnRITmdhUk5oUVFUSWhjREx3Yzl0TnBNOXJMZklUMmpSS2tmY2l4ZUtRdmplc1prQUNHZ3hrN1dsMHZCWWhNcHU5azRCa2pUVzY0YTFRMGFDLUVrQnhFUGJVTGx4TnkwU0NHOWZ4aF9Ba0x3UGhpVVB5R0xYMUs1OGhGS3E3bVd2SQ?oc=5",
+      "category": "entertainment"
+    },
+    {
+      "id": "496aeb97d622",
+      "title": "সিঁদুর-পর্বে পাকিস্তানকে মদত চিনের, পেন্টাগনের রিপোর্টে চাঞ্চল্যকর দাবি",
+      "source": "Aaro Ananda",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3A5aGdhYXk3STdGamRCMmZrSHFJZkpNX2k4Sm9DcVM2VDZWalZQSWp3RU9hVlhsVHB2Sy1TbUcwOXMyaUpiUXJaWDNRZjRwSUxxWmNoWTF0OVBlekJUMk5WRzNKZkVfYk00WVBRcjVfcmQ1VHFJS3FEZWhFMXRhaEpFeHFlb0ZZVlFBNEVUSzJuYWhjbXp2UDZuM1U1QXdsbUVrMXVubkJjNTJKcWpqVXNYLUFQZw?oc=5",
+      "category": "world"
+    },
+    {
+      "id": "fa6af2f6fe92",
+      "title": "BJP Bengal: নতুন বছরে মহিলাদের মন বুঝতে বিজেপির বিশেষ অভিযান! ‘নারী শক্তি সম্পর্ক’ কর্মসূচিতে বাড়বে জনসংযোগ",
+      "source": "News18 Bengali",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUFHajlxWHFGOUZTNFpnNExFaFJ0Mkd6NGs2cGtLcElTYVE5UndJWGRkNmlFUzF2eUFabU9oRVk2ZjduVVZiMXpOOWJTal9pbVhYdmd0a2R1UW03YmdxQ1JBWDhxeU5NX3I0VWdWRDNoZHVEVVRyWmIzV01uQ2lhUGZiZnJnNmh6VEFfLU5yX0xYcHNQaExpSng0M1NOYmJ1WE9oRWVOc2NsZHg3dGRkVHFwVEFibmlN?oc=5",
       "category": "west-bengal"
+    },
+    {
+      "id": "c7dddb35b478",
+      "title": "Sabyasachi Chowdhury: ২০২৬ শেখাল, সবুরে মেওয়া ফলে, সাধক বামাক্ষ্যাপা-র সাফল্যের পরে উপলব্ধি",
+      "source": "এবিপি আনন্দ",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLVBXQjRPV2xBZHB1VXBYal9sZFkyR2pCRk5GNVlFaHFHLXJaR2p3bVJhN1VrNnp3YTIyY1dkVWktT2E3RTBocUQ4VHVqR0lWNm4wcFlNV1pMaWNPeDl6N0VEV05tMS00RTRKRzV3VllhVmd3N0cyaVF6RXZCdTloQmF6YkdhZHNlZjdSdTV5ay1HUUlTVF9ncEJtMjhmZE5mdEFrWTIwRHM5QUZhMF90TjI1bUI5ODFGUWczTEY2YXNKOGl4cTQtek5MTks3eHk0R295T2lwZ2VQQdIB3wFBVV95cUxNNzR5UDRaQUllNVlweVhjSXdNU3Q5S0RzRTJFbVZMVGwxUFdUdnZVeHhjb0ZGSHNSeGJrQWJueU0ycTUxalNTcUV1S01mdXk0b1ZrbkZLTkFaQmdnQ3U5YnRsYndYbXZPZHBKeE1JelRvN2NndTFDbzZKZ3p3Z2ZSY1JsNG5SekFOUUJ3eGlJTzlmSWpZTVVxeHVCR2ZBTjlMSVZmTjJORU9nbzNGUkh5MXRmdHlsdEJRMnJXa1MzcnJJVWFaVm0xejhzVGlIdHhPYU53eFlYbHVIZlJtZldr?oc=5",
+      "category": "entertainment"
     }
   ],
   "articles": [
     {
-      "id": "6b1ab82004d7",
-      "title": "জনবহুল এলাকায় বেআইনি গ্যাসের গুদামে আগুন, আতঙ্ক",
-      "summary": "Anandabazar Patrika Narendrapur Fire Incident : নরেন্দ্রপুরে কাটা গ্যাসের গোডাউনে বিধ্বংসী আগুন, বিস্ফোরণে কেঁপে ABP Ananda নরেন্দ্রপুরে গ্যাস সিলিন্ডার গোডাউনে ভয়াবহ আগুন! বিস্...",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUVONEFRQzd5dWQtb1BxeDhrWm4tNHhWMDFOQXk1ZGJzbkhRaG43cDd5aWdCbVFYTkNOM2IzUjljUWVXSEY2cHVKblB3S21ualJxX2k5d1JMZndvOGtlR1dWbkNGY1VUb1YxbXZ6cm9QVlNKMHc4UGg0VWMxWms1cy00NHNkRWxDdkZYdHlyb09RLWtrbERIXzFR0gGaAUFVX3lxTE1VRU40QVFDN3l1ZC1vUHF4OGtabi00eFYwMU5BeTVkYnNuSFFobjdwN3lpZ0JtUVhOQ04zYjNSOWNRZVdIRjZwdUpuUHdLbW5qUnFfaTl3Ukxmd284a2VHV1ZuQ0ZjVVRvVjFtdnpyb1BWU0owdzhQaDRVYzFaazVzLTQ0c2RFbEN2Rlh0eXJvT1Eta2tsREhfMVE?oc=5",
+      "id": "10abaab08d3b",
+      "title": "‘ঈশ্বরের কাছে প্রার্থনা করব’, সোনু নিগমের পরে এ বার সিউড়ির সুমনকে মুম্বইয়ে আমন্ত্রণ অনুপ জলোটার",
+      "summary": "এই সময় থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbGZZb3RuYm0yY0hjN1dfcXFKSU9jRVhZMUFIeUVQeXJBSzZMTjV5aTlxMlZOZEw5Rm83VUpicnFpSEU0Vk44RUozZnQyRXpFT3VBWkMzWkJwbnMtWk9pdlhtR0R0ME9kbGZsVVVZZzJSUUpIYWdfdUhvR2N3eVd1SnlZc2JoM1FsS2hKamxnZjY1Rm03WWhIdjI5elZvU244Ump1SHRSVUtCaVRNT0xQN2pZLUV4VEJTMG9fbFNfeWlEMV9JS2Q4bGFMT0dFRzNXaXfSAd8BQVVfeXFMTURDMGtseXh2RDFmdklUcXh2cnJxQk1tSnR0eUFhcjhFRUQ0TVFSYVZwZHFPUF9TVmZJb2tGcTZTR2pISjIyTmMyS0M3SDNqRDRkeTNkajJzb2tic0xWUU5MY3o0Vmotc3JpMGk1QkRuQUt3YV9lc2RBSUVjaTdXTEl1Sk53eWdIeGYxUXFzOWJ2Wm5wZmVuQ1pJbkFoQW1ubnhQYloyd21hU3UwLUt3RFZmazM2cXBtTmc0cmNFOHdJV3ZTMWlCU3JvOGJjbFI4NGZzakRsM1JwM2pRMjBDYw?oc=5",
+      "source": "এই সময়",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T09:17:47+00:00",
+      "publishedTimestamp": 1798622267
+    },
+    {
+      "id": "7b16a817588f",
+      "title": "কাঁটাতার কেটে ঢোকার চেষ্টা! কোচবিহারে বিএসএফের গুলিতে মৃত্যু বাংলাদেশি অনুপ্রবেশকারীর",
+      "summary": "Sangbad Pratidin কোচবিহারে বিএসএফের গুলিতে মৃত্যু বাংলাদেশি নাগরিকের! সীমান্ত পেরিয়ে অনুপ্রবেশের চেষ্টার অভিযোগ Anandabazar Patrika কোচবিহারের বাংলাদেশ সীমান্তে চলল BSFর গুলি! ভ...",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1M4RFVqeURkOXh5TUFIT05aeDNfdzVvQWg0dEprdHFrNklvR3l4QllRbWQzZU0wM1dBRGJ0TTM4cmh4VXR2Wm0wcmgwOW1BUTNuTWhuakk3TXJxNXQzS29icERQd0JUSS04NE1WZmJqZTRzM0QtSXMyMzBiVzBybG0zZ19iTmNzQmdZMzUyZEs5VWJ2ZjRZRzNRUDhMVm9jOVU3VjNxNkhJejE1dWVj0gG3AUFVX3lxTE1Uc2o2UE1oXzBvRHZxdm1mMHA3WVhGd3RCN3lyQTEzNmZxOVNuZmRhdW9zMHNoLVk3RjltdHRTNkJrVWtWeElYNU9WN2dSUDg3Ny10NjFpS29DNy1sYTE0aUo1LUNYYXcyWEQwZnVQelNTTlo2UkZvdV9JeDVrTmpla0NHcjJaMkNRbnB1dHJTeXBKLVA1MHZocGdzWDMwd1dmaTduSng4VVV3NTgtNUhJMkRoeXlSNA?oc=5",
+      "source": "সংবাদ প্রতিদিন",
+      "category": "world",
+      "image": "",
+      "publishedAt": "2026-12-30T09:08:33+00:00",
+      "publishedTimestamp": 1798621713
+    },
+    {
+      "id": "16e63cc2e47c",
+      "title": "ছুটি কাটাতে গিয়ে বিপত্তি! ট্রাম্পের পাতা ‘ফাঁদে’ থাইল্যান্ডে ‘বন্দি’ ইরানি সেনাকর্মীর দল",
+      "summary": "Sangbad Pratidin",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc1pNTmMteDE0R3hkbEZLaVpvNmNPc1dPWXpyVlVKXzl1N280UFRJTlN2NjQxNEdJMHdFZ2djdUU2OFFIbFJfcUljQWVfR3B3QWNkaTJObW5qaXg3V1Q2ZFNEdVB1MElCcFdyeFhMNGxmaTJnSUNRcU10OUlVbVhaLXFNRjJoMTdVMXp4RnkxZnRaWk9tdUQ3MDNGZ1hLWVRiX21TMHg1a1gtcmdCcTdybl91ZnpZWkxGX3NVTXV0dFZjd9IBygFBVV95cUxPWEJlZUdXRmptM2FCUktIRU5KV3FxOW5BaWxRc3JsMFVrZkdJMDFRMkRBMzBwQ1RwbHZQWkN6ZEh5djRVYjhPMDQ4dHpjY3BBM0lxUFRDWThHVUlYWFRGOEd1aTNWSzNQSVJ1TXJZV3lFSlBNNWYzaGJhT3dqV2VSLUk4cWdzM2pNMFBpMXNBdi1PNG04WVNnbVQ4N3A5TmdJUHlrWXAtQjRmSExJaTkwcXp2cW5LcW96a2xUei10SURKV29LVEl2a1RB?oc=5",
+      "source": "সংবাদ প্রতিদিন",
+      "category": "world",
+      "image": "",
+      "publishedAt": "2026-12-30T08:53:13+00:00",
+      "publishedTimestamp": 1798620793
+    },
+    {
+      "id": "1c2477c37bf1",
+      "title": "Gold Price Today: বছর শেষের আগে দাম কমল সোনার, প্রায় ৪ হাজার টাকা কমেছে রূপোর দামও",
+      "summary": "ABP Ananda Today Gold and Silver Price: বড় পরিবর্তন সোনা ও রুপোর দামে, বছরের শেষ সোমবারে সোনার বাজারমূল্য কত ? ABP Ananda এখনকার দর - ৩০.১২.২০২৬ Bartaman Patrika আজ, ৩০শে ডিসেম্...",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa09rM3ZJTVRYWXdxeWxsWUNyTUw5N182SjVDUmhzZ29uSGZuNm9nSjZBbnk1MDVhcWpKcXV1QmFUTldEa01VTjl5ZHMyY2xlV28yWmxyNFIzWEZzeTlLdGR1U1ZRdENvLXl6dllQdGwxVlJHM2NDS1Q0Y2stelRwaFM1TjdVUzlDWXJNOXBBMHVaZUJwc0o4cy1LMVZUZWVQWkpONGpVdVQ1Wm1lelVTaTJzVUUwT2dHdDBNQzFfdzdTYnNLajBtVnhFZ1lmZE13YUdNTzRLOVlBVXlFMW1kWmVZVEs0NndMTVdfRGhlYzlHMEpkVnfSAfsBQVVfeXFMTVpQUGlqSngyRlp0bDhXTkxiazZVdXNlZm5QOHhvemZvalVDMWR6S2lPVWp5ZkEwNEdCZWhzZWZFakU2cHpsLVRxLTVrNG8yTktndnM5TWcyb0RSbUx5VDJOaTNBc3J1el9hRVdrT3FPWUEzX1FOVFFncUtrd2VGUUVyUjFreFMtQV9JNGYyTjhpRTdyWlV5RzNZVWRkSFdSRDBGdzRrTldFWFR2SDhndDZXSnd0RjFqR01jNHRHeWx0YzVmbmlNT0c0aF9BOTRZcEpNVEp1WE5pZ2JXTnJKYlQzS3ZNeDlLakRvLU8wY0tiV1F3bld4TzZJaFU?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "world",
+      "image": "",
+      "publishedAt": "2026-12-30T08:51:16+00:00",
+      "publishedTimestamp": 1798620676
+    },
+    {
+      "id": "0761c4eb89a2",
+      "title": "Anirban Chakrabarti: কমার্শিয়াল হিরো হওয়া সহজ নয়, তবে কিছু ক্ষেত্রে চরিত্রাভিনেতাদেরই প্রয়োজন,",
+      "summary": "এবিপি আনন্দ থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdUhOSHRVcXBERE54eFE3Ylo5cUZCazJoVXQ1QVlBR00xWm5sZ09vUVZFMTBoRC1JOWp0QjhnbEtaaEFlNEZIYjhycTZjMDEtWVBrOW9mM1hXUFFWRjJsRTBfWTBQOUl6Z1BCclc2ZEhOck1NNDItbnJyUVp1ZlhtNFhNbXZYb0tZQ2U2U0N6cVBCRGwwYmU4eTBuLWJOS2xsa1lmX2FybmkzcTlmVHp3YW10OVQyc2pybHB3eEhtaHhFVzNnVWJLQkNkbURrNWU2TnktRlZBTl9XcnR1M2NKZTlmcVZTVmlyN0pnZEhn0gHzAUFVX3lxTE1uTTNPOHVTZU1lanVRUERPME10NHowOUdYXzE3Q1RQNWw4NVpyclBSLVNZYzY1UzlvUTBQNDJic1NzWFJCRHVlMy1xRzRYV0tiQ0hmcENJdjVibUtra3hNZWJ0amttZnVRcFktbFFkaVVibnRITmdhUk5oUVFUSWhjREx3Yzl0TnBNOXJMZklUMmpSS2tmY2l4ZUtRdmplc1prQUNHZ3hrN1dsMHZCWWhNcHU5azRCa2pUVzY0YTFRMGFDLUVrQnhFUGJVTGx4TnkwU0NHOWZ4aF9Ba0x3UGhpVVB5R0xYMUs1OGhGS3E3bVd2SQ?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T08:47:31+00:00",
+      "publishedTimestamp": 1798620451
+    },
+    {
+      "id": "496aeb97d622",
+      "title": "সিঁদুর-পর্বে পাকিস্তানকে মদত চিনের, পেন্টাগনের রিপোর্টে চাঞ্চল্যকর দাবি",
+      "summary": "Aaro Ananda অরুণাচলকে নিজেদের 'মূল স্বার্থ' দাবি চিনের! পাকিস্তানকে যুদ্ধবিমান দিয়ে ভারতের বিরুদ্ধে কৌশল, পেন্টাগনের রিপোর্টে উদ্বেগ Asianet News Bangla চীনের সামরিক সক্ষমতা বৃদ...",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3A5aGdhYXk3STdGamRCMmZrSHFJZkpNX2k4Sm9DcVM2VDZWalZQSWp3RU9hVlhsVHB2Sy1TbUcwOXMyaUpiUXJaWDNRZjRwSUxxWmNoWTF0OVBlekJUMk5WRzNKZkVfYk00WVBRcjVfcmQ1VHFJS3FEZWhFMXRhaEpFeHFlb0ZZVlFBNEVUSzJuYWhjbXp2UDZuM1U1QXdsbUVrMXVubkJjNTJKcWpqVXNYLUFQZw?oc=5",
+      "source": "Aaro Ananda",
+      "category": "world",
+      "image": "",
+      "publishedAt": "2026-12-30T08:26:23+00:00",
+      "publishedTimestamp": 1798619183
+    },
+    {
+      "id": "fa6af2f6fe92",
+      "title": "BJP Bengal: নতুন বছরে মহিলাদের মন বুঝতে বিজেপির বিশেষ অভিযান! ‘নারী শক্তি সম্পর্ক’ কর্মসূচিতে বাড়বে জনসংযোগ",
+      "summary": "News18 Bengali থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUFHajlxWHFGOUZTNFpnNExFaFJ0Mkd6NGs2cGtLcElTYVE5UndJWGRkNmlFUzF2eUFabU9oRVk2ZjduVVZiMXpOOWJTal9pbVhYdmd0a2R1UW03YmdxQ1JBWDhxeU5NX3I0VWdWRDNoZHVEVVRyWmIzV01uQ2lhUGZiZnJnNmh6VEFfLU5yX0xYcHNQaExpSng0M1NOYmJ1WE9oRWVOc2NsZHg3dGRkVHFwVEFibmlN?oc=5",
+      "source": "News18 Bengali",
+      "category": "west-bengal",
+      "image": "",
+      "publishedAt": "2026-12-30T07:54:00+00:00",
+      "publishedTimestamp": 1798617240
+    },
+    {
+      "id": "c7dddb35b478",
+      "title": "Sabyasachi Chowdhury: ২০২৬ শেখাল, সবুরে মেওয়া ফলে, সাধক বামাক্ষ্যাপা-র সাফল্যের পরে উপলব্ধি",
+      "summary": "ABP Ananda Sadhak Bamakhyapa: ধারে কাছে নেই 'রামায়ণ','ধুরন্ধর', বছর শেষে IMDb রেটিংয়ে প্রথম 'সাধক বামাক্ষ্যাপা' AajTak Bangla Sabyasachi Chowdhury: দেব-শিবপ্রসাদের ছবি মুক্তির প...",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLVBXQjRPV2xBZHB1VXBYal9sZFkyR2pCRk5GNVlFaHFHLXJaR2p3bVJhN1VrNnp3YTIyY1dkVWktT2E3RTBocUQ4VHVqR0lWNm4wcFlNV1pMaWNPeDl6N0VEV05tMS00RTRKRzV3VllhVmd3N0cyaVF6RXZCdTloQmF6YkdhZHNlZjdSdTV5ay1HUUlTVF9ncEJtMjhmZE5mdEFrWTIwRHM5QUZhMF90TjI1bUI5ODFGUWczTEY2YXNKOGl4cTQtek5MTks3eHk0R295T2lwZ2VQQdIB3wFBVV95cUxNNzR5UDRaQUllNVlweVhjSXdNU3Q5S0RzRTJFbVZMVGwxUFdUdnZVeHhjb0ZGSHNSeGJrQWJueU0ycTUxalNTcUV1S01mdXk0b1ZrbkZLTkFaQmdnQ3U5YnRsYndYbXZPZHBKeE1JelRvN2NndTFDbzZKZ3p3Z2ZSY1JsNG5SekFOUUJ3eGlJTzlmSWpZTVVxeHVCR2ZBTjlMSVZmTjJORU9nbzNGUkh5MXRmdHlsdEJRMnJXa1MzcnJJVWFaVm0xejhzVGlIdHhPYU53eFlYbHVIZlJtZldr?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T07:50:21+00:00",
+      "publishedTimestamp": 1798617021
+    },
+    {
+      "id": "f4eaa32aa5c0",
+      "title": "আজকের দিন মেষ রাশি- ২৯ ডিসেম্বর, ২০২৬",
+      "summary": "Anandabazar Patrika",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVRVblpfNEpIOXZ4UWw1a0ZGNndLYmVVZ2FyaDNTZ1B1ZnBhVlhiZjhBUlZTd1hja1h6OTUyeUVMMGFhaVJ3VmRPemJDN29DR0czZ3dFS0ZlcWVuRGo4VmhtYjZFQk5NMmhiVUR6RF91dF9heGFNNnNiUG5CZnh0X1VjNUhNTzJhaFM5ekFiQTVkaUFNdnBqdjg2SDRGcUs5Y1ZDRFJaOC1OWU1K0gGyAUFVX3lxTE4xbHVVTldjS3dDUnBuZlh3X2pBR084REZNbFlxZldad1ZNY0pOSzVmOThSTjRUTGN0dGhhN1ZXQTV4QmtFbk11M190NW92QlJfU1BERm5sanpIbEptTlVzNGQzRGxpU1JudUFjTVhJNGdrU0Y0Z09tSWIwdFR3UmJVSEV6bXIyOERuSU95Vnc2dk1PRTBtMXdKdm9LbTBjX3hPOWZoTzRwQ2g0S1FoYnNVX2c?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "west-bengal",
+      "image": "",
+      "publishedAt": "2026-12-30T07:38:47+00:00",
+      "publishedTimestamp": 1798616327
+    },
+    {
+      "id": "71f9bbf87aeb",
+      "title": "‘দিল সে’ থেকে ‘বাদশা’! শাহরুখের পুরনো ছবির একাধিক গান ‘কিং’-এ, আর কোন কোন সুর শোনা গেল?",
+      "summary": "Anandabazar Patrika দুর্গাপুজোর অংশ বাদ পড়তেই বোরখা বিতর্কে ‘কিং’! দৃশ্য নিয়ে আপত্তি তুলে নতুন অভিযোগ TheWall ‘কিং’সিনেমাকে ঘিরে নতুন বিতর্ক! হ্যাকিংয়ের জন্য বন্ধ শাহরুখের প্র...",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUpWdlhpSUFVWDh3bThqbThvWWlHaURrQnNsMWhReXFMeFlON2VKWkhIaV8tdk1sVDJZd3JOZGczLUhDS2RQX01peDVtVXZCc211TjR2SUpIcl9rM2p2OU55UTFTWmJ0MzNibnZTbTJjV2hNYlVfaERtVUl0bkNTOGNVNW02cGRsd2REaUFjbnpnaFcyME1rM2syOUt2WUpIQ25xQVd1VmdfZ0lXN1FCS1AySVdva1ZlRngwUVZMWXNLQmNNOFVpaFFIYw?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T07:34:38+00:00",
+      "publishedTimestamp": 1798616078
+    },
+    {
+      "id": "dc5844981983",
+      "title": "Narendrapur Fire Incident : নরেন্দ্রপুরে বিধ্বংসী অগ্নিকাণ্ডে গ্রেফতার ২, জামিন অযোগ্য ধারায়",
+      "summary": "ABP Ananda Narendrapur Fire Incident : নরেন্দ্রপুরে কাটা গ্যাসের গোডাউনে বিধ্বংসী আগুন, বিস্ফোরণে কেঁপে ABP Ananda নরেন্দ্রপুরে অগ্নিকাণ্ডে গ্রেফতার দুই! বেআইনি ভাবে গ্যাস সিলিন...",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3lGaW43bVcyeFBCN1Y1LWl3X2tZWVZxemhxWll6RDlIV3dTenNPNzJjNzRrdFhEMS1HTUxJX2dZZlowbHZad3BnSVEza2pPZVI4N2IwWkFEU21CMDltUDlfZExQTGdBRVZ0ZkN5S292Sm9WVTJ5WFA0cDhLVmdqUVh6QzNGVENhaDJkLTJYMXBfQUt5NUtBdFdxanRrZk42Q0JlQlc4WFRCTG_SAbABQVVfeXFMT3NsRmtVZUlKX0tDVEVZMkRlMlB2NmVfdXFnZGlMY04xbUFuajdaY2Q1bElLQ0RoOE13Q3R2ZjZBb2dvanh5SlV0OFRkVnhjLWR4MURZbDBsNU9NWDdsUzh2Rml4cG1hSGRuRkJLUkZLN2FMQUNyUkxPV0ZwZmF0Rm5feGQtb0dZcDV1R2tfNUNnaDNsQlJXZERzSlJKV0hpSTd5MUtucnlITkFZWndDMF8?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "india",
+      "image": "",
+      "publishedAt": "2026-12-30T07:32:25+00:00",
+      "publishedTimestamp": 1798615945
+    },
+    {
+      "id": "6d90f220249e",
+      "title": "বৃষ্টির জেরে অস্ট্রেলিয়া-নিউ জ়িল্যান্ড তৃতীয় টেস্ট ড্র! বিশ্ব টেস্ট চ্যাম্পিয়নশিপে কিছুটা সুবিধা হল শুভমনের ভারতের",
+      "summary": "Anandabazar Patrika মেলবোর্ন টেস্ট ড্র! এখনও টেস্ট চ্যাম্পিয়নশিপের ফাইনালে উঠতে পারে ভারত TheWall বক্সিং ডে টেস্টে অজিদের লড়াইয়ে রাখলেন স্মিথ Bartaman Patrika WHO- র সতর্কতা জ...",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWZWSl9BaXBwZE9NLVh4MEFIUW5raUFJYzFKSlI5MWl5c1RQV3pSOEo0dlNWWFFwQ0Z4cnEybGpEYmRUWmJ2VDRfM1BXQUdCWEwwcm1IWml5MUtFRXJNcmZQdXZTa0tIRGFjRFhJTEpTRkpkMGdfeXBldFBKVUtaamFaMlVxMHJYMDJaQTRPeWM4N3FPRlZ6bjhEVjBuMGRaSlpRNTRoRTgyQ1ZaM0FtRU1OcXF1azhQckdMM3JLMGZQNGQ0SE1MY2RqWVI2QnE40gHWAUFVX3lxTE5qT1hZNVBpOHg5MGVPclotdkFoRkcyelNBQ2hQUXRlaXk0VFpzWVJkdUxHUkdpNFR2b05FVHN6VjlIUTdyc1ZvNFhla3h6aWNDRWxnbUdzNDE0dk9EUVBmUHZvU1NQcEFPZjNLOGFPWDJrMUMyanV0X3UtN1E0WndvTWRCUEdfTWZ0cVJvQThucTFtV09vZ0haS05rd1B0MmN2OHMtY19BOVZnUXlNQUdZWDRJLWNSR29tMWMyWjkycElMbzZXWWpmUEF3NlptRXFBOVZXamc?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "sports",
+      "image": "",
+      "publishedAt": "2026-12-30T07:13:27+00:00",
+      "publishedTimestamp": 1798614807
+    },
+    {
+      "id": "78ced5f3416d",
+      "title": "Arijit Singh: প্রবল জ্যামে অনুষ্ঠানে পৌঁছনোই দায়! গাড়ি ছেড়ে স্কুটি চালিয়ে রওনা দিলেন",
+      "summary": "ABP Ananda সময় বাঁচাতে গাড়ি ছেড়ে দৌড়ে স্কুটিতে উঠে পড়লেন অরিজিৎ সিংহ! মঞ্চ থেকে ধন্যবাদ জানালেন কাদের Anandabazar Patrika জ্যামে আটকেছিলেন, গাড়ি থেকে নেমে এক কাণ্ড ঘটালেন অ...",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc09mbWpnUngwZmZzZnR3ZTlCeU90X243T3dpU2hkeGFORlIwSzZNWGRCRGdpQWc2bHphR0FzMmZER1BEZGFZT01FRVl5MFZ5TXEwajAwdUN0TE1vMkJ0a19waWRyMUl0dUlfT3hvWnNQWGVnYlY0dEVTb3k3WjRId0JkWWJjakp6OUlpNHNYYWdaUmM5SFVES1lqdmJyRHlScVZTNGM3N2Q4eWlud2k2aC1Jb3ZLeUdQTDRKZXFXZDNWNFdsb0pSQjFVY2NqYWVYU1ZnYkY0RTk1ZHU2dVZuUnZ6b0FvaW1tZEhsZTdIb0JOQQ?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T07:09:24+00:00",
+      "publishedTimestamp": 1798614564
+    },
+    {
+      "id": "eb22b73005f1",
+      "title": "দোনারুমাকে বসিয়েও জয় অধরা, এভার্টনের মাঠে রুলির বিশ্বস্ত হাতে মান বাঁচল সিটির",
+      "summary": "Aaro Ananda প্রিমিয়ার লিগের দৌড়ে আর্সেনালকে চাপে রাখার সুযোগ হারাল ম্যাঞ্চেস্টার সিটি, আটকে গেল এভার্টনের কাছে Anandabazar Patrika দোনারুম্মাকে বাদ দিয়েও স্বস্তি ফিরল না, হোঁচ...",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekFxQWRPbUJIN0w2QnlLelpGazF0YUktaTczY0pGS0NIeGZzZkdJRkRvNVRpZm1jUXExZENOUzBtRWlZVnhYTGozc3FmZ2JMZ0Z3RkJVdGlKSnFfWmZDeFJVMlVfNE5JVFVmYlh1enhkVC15UE1KWmNHQjI1bkw0YmVqRXV2OEw3bEZxaGwxZGRJS3F0OXlWaEN4R2dvOUNlenhySGtPRE9ENHBwTV9McVVVaF8?oc=5",
+      "source": "Aaro Ananda",
+      "category": "sports",
+      "image": "",
+      "publishedAt": "2026-12-30T07:08:10+00:00",
+      "publishedTimestamp": 1798614490
+    },
+    {
+      "id": "dce8db626247",
+      "title": "বন্ধ বার্ন স্ট্যান্ডার্ডের গোডাউনে বিধ্বংসী আগুন, চরম বিপত্তি, ঘটনাস্থলে দমকলের ৪ ইঞ্জিন",
+      "summary": "Aajkaal Howrah Fire News: হাওড়ায় বন্ধ বার্ন স্ট্যান্ডার্ড কারখানার রেল গুদামে ভয়াবহ আগুন, ঘটনাস্থলে দমকলের ৩টি ইঞ্জিন দুরন্ত বার্তা হাওড়ার বন্ধ বার্ন স্ট্যান্ডার্ড কারখানার...",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGhZSGxBUi1VV1FVQWV1WG90Uy1DdXUxdUhjd1VCcFEzc1g3R190MzdqeUhHTWU0RUtlSThPVmg3QkVpLXlFeFhxekVUNDlsRTY4OF9ZNTFvV1Nvcmk3bXFPNGRyWFJ4Zk1kdEcxVlhESzNERUNTRmNwdEM5VEdBUlU2R3hLQ0RlV2FkcHg1WEdWcnJHNTJUcnpyaGQzdmhJVVpJQ0VSTnEzelFVMlM5VlI2RjN4M29CalY3N1BvN3Q3ckFHWjlJYndZZHRqWDJsckZLbQ?oc=5",
+      "source": "Aajkaal",
+      "category": "india",
+      "image": "",
+      "publishedAt": "2026-12-30T06:58:00+00:00",
+      "publishedTimestamp": 1798613880
+    },
+    {
+      "id": "fa1a9b784ef6",
+      "title": "Corona Virus: রাশিয়ায় ১ সপ্তাহে অসুস্থ ১১ লক্ষ, নতুন করে ছড়াচ্ছে কোভিড?",
+      "summary": "AajTak Bangla একসপ্তাহে ফুসফুসের সংক্রমণ ১১ লক্ষ ছাড়াল রাশিয়ায়, বন্ধ ৫৬৪ স্কুল! এ কোন মহামারি? Sangbad Pratidin নতুন কোভিড ভ্যারিয়েন্ট PJ.2.1 ছড়াচ্ছে বিশ্বজুড়ে! নিউ ইয়ারের আগ...",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVFZtdFVnZVhjRnMwSHJuLWJFWTVXVVI1UW84NnoxY01laEh3dTlyc1BaVkp2akMwNmFIVUJndjhNQVpHQUxPVXhVcnNoZnhJTVRNSU5NQUJOakJLeGZYWFBDSDdQNWRGeS1NMG1xRWtUU191dkhJejVWQ3F4cXlUa2NvTGFkVDQ5RzAzcTF1cWpPQUZ3TWVqVDlac3FfbmJxVXJYVTBvTmhCdDBSQUQwUWVZa0Y5dXo4bkYzdkRPbGRtci13LTBFOG00VTJEeEcwYVdYUTM3c2V5YTlTTjlr0gHkAUFVX3lxTFBabDcycDhuUXVQU2VwME9mS1VHWXV6YnFGM0pQVlpENDg0cXdkUWIwVjZxaTY4S3EyZlRpTTNoQ2RMaUtHaTh0V045cFRzR2Z1U09NT2xCNXExX0twcWo4UGJ3SnRFTnRreVltVXR3SGNnYjJlem9oZ0twTmNJOU81bGQ2aXV1MllJZmxtTHhJaEdtckJOYXcxaUVGUkpTeTdBTTFycEtmNGNPbEVyMHNael9KTHNmaVQxY25XUHpnTzlMQWtuX0RKV0ExVXVWX2RraVVKSW5qZzM2d3ByMFdkUmNKWg?oc=5",
+      "source": "AajTak Bangla",
+      "category": "world",
+      "image": "",
+      "publishedAt": "2026-12-30T06:57:02+00:00",
+      "publishedTimestamp": 1798613822
+    },
+    {
+      "id": "04877a356a4b",
+      "title": "Jasprit Bumrah: অজিদের বিরুদ্ধে কি ৫ টেস্টেই খেলবেন বুমরা? প্রকাশ্যে বড় রিপোর্ট!",
+      "summary": "TV9 Bangla Jasprit Bumrah: বিশ্রাম দেওয়া হলেও, শ্রীলঙ্কা টি-২০ সিরিজ়ের মাঝেই বর্ডার-গাওস্কর ট্রফির ABP Ananda",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkFmZ2I2Q2JmTGZCTDhubldwWjFuWmtEZ2VJLWlBSXhKaVRsa1dnNzVfSTZXTVZlMTZGSVZRSE5KMmJoa1hWU1pQLVlUNTVPNVk5aUc5NWlUYXNZeVhURzdMR1NGUkNQT25xaUk4MElXdm9yYnNwaTR6WGFfTDFSYXBnZkZfVldhMEc4ZGEwdjJvaFhoWDBHM1p1UXRYMHdZX3cyMDdoYlVtdWx5bDZfNmdOZU9VTFlySmlYRHF6Zw?oc=5",
+      "source": "TV9 বাংলা",
+      "category": "sports",
+      "image": "",
+      "publishedAt": "2026-12-30T06:53:27+00:00",
+      "publishedTimestamp": 1798613607
+    },
+    {
+      "id": "359de8645d3f",
+      "title": "Ahaan Panday: প্রয়াত আহান পান্ডের দাদা রনিত, পুরনো পোষ্ট দেখে চোখে জল নেটপাড়ার",
+      "summary": "TV9 Bangla চিরঘুমে অহানের ভাই রোনিত, অভিনেতার ভিতরের ‘সুপারস্টার’কে আগেই চিনেছিলেন এই ভাই Anandabazar Patrika সাইয়ারা অভিনেতা অহন পাণ্ডের দাদা কে? মাত্র ৩৭ বছরেই হঠাৎ মৃত্যু, চ...",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOemZma2FQQkVGY2piNlM2YVJLRFhPMlV0XzBNWkR4Q1NTcEZOUTF2b1kwUEU1NGJ3eTI4ZXR1eGVneEFZR3JkbEhHUWZJZDBUbldnWXZJek1jNkMzRkd5bXRTS2traXI3dWk1OFVTYlh4NFg2VmhCbjZjYnR3ZURCSkQ4ckp3dklZelFpLWluVmV5aXJ1dnJ0WXI3QUNqQ2g2bEtjMDZCMUdOQWN2NDVFY0tIUHF5LVlBbWh4aFdqN0p3RkN4Q1Ffa1ZtTjZGcFA4SnRiNVVIRXhLcVRtVl9HSTFCUXJ4VmlIN1VESDRfVkw1MkJES1RMdktncjlTTTE2dGN0TVlYdy1HZ9IBjwJBVV95cUxPUzBBNWllNTZtLVJmNDhOWHlKWENuRTF4TUVtMmtibFI5MEJaSEI5cDdnZjVRRzh1dlBYUG5CU0dra0YzekVIUnlYM0p1dFEwT3VUZDM1TFNsM3ZWRzBHSV9vbDRpTzd0aGhzYUdQc3Fkb2hTVXJST3JjTnRaZmFpcnlGaTBxbmhQS25YVy1tNFZCbFlPbUQ2OTd5T1NkUXdrMkltd0VqWmpYNldVZjdkaDlPLU5wMHpCSU9IT3N1cS05Mm01NWROZU5rX3Rfb3FDUXc4dndGZHA3UmwtdmwzdDV3Z0Q5LUlXS0k5WG5vQlRzTWQtZ2VHUHlyQm5lVnpWMktkUExGWnE1V29TX0FR?oc=5",
+      "source": "TV9 বাংলা",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T06:47:48+00:00",
+      "publishedTimestamp": 1798613268
+    },
+    {
+      "id": "0be43afeaddc",
+      "title": "ফিরতে পারেননি হাসিনা, বাংলাদেশ জুড়ে আওয়ামি লিগের উপর ভয়ংকর হিংসা, মৃত ১৭",
+      "summary": "Sangbad Pratidin এ বার জেলায় জেলায় আওয়ামী লীগ দফতরে ঢুকে মার, ভাঙচুর, অগ্নিসংযোগ! বাংলাদেশ জুড়ে দু’দিনে হিংসায় নিহত অন্তত ১৭ Anandabazar Patrika কালনা সেতুতে বিজিবির হত্যাযজ্ঞ!...",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWW9HaTFfWlhDOWc5b3ljdTFhLU1EUTFfQVFrX0ZJb2xRVFdrTzRxTUdPdDdUaUtLQXVaOVhreWZjWDVBLWxhQVJIVzVoQ2FNdDFIX21zUHhXNnVKU05ybTFxTmNhejItY25Ba1VNU21Xdlo0b2dsUFM1cm9rTWJiaXJCdTV2NkFxOVFHS2tRU2J2R0VxNHFNZ1kyNkljUTBIcFV3OW8xRVNMUlBEdWIwaTZ0c3NUMTJsODRfQjlVRkx1dk5WWnJYTnJ1SnB4Q3Npc1UxRFpQONIB3wFBVV95cUxPeG9NdWpEUGNQeUFFUl9fM2s2MktTcFVBbTNtdG9xQ2t0b2l0enlzaXRTQUNXUExKTnV3LTk3T1VMZm9Hbk9iTUNydHk5d2RybDFVX1BhQ0dtcUJXVmR6MDY0ZXNqa3VLcDdrZ2VrdU4wZm12MTJ3cV9sMmVEclB4Y3RnaURQTTN4NmNTU28tYUZibU1Yd1VhSGJveFFtVm9kUFhHYmhHTHVnd2hmbUpSZzhmNlZCeEkwbkx5UnJLVlhxdHZKT084RWdwWGkyaFc3OXlOeDdDQ0J6anJPaURF?oc=5",
+      "source": "সংবাদ প্রতিদিন",
+      "category": "world",
+      "image": "",
+      "publishedAt": "2026-12-30T06:46:47+00:00",
+      "publishedTimestamp": 1798613207
+    },
+    {
+      "id": "d1a38b01fa87",
+      "title": "Yearender 2026: নিয়েছিলেন দীর্ঘ বিরতি ! কামব্যাক করতেই পর্দায় ধামাকা যে তারকাদের",
+      "summary": "ETV Bharat থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSEttbUtnalBfVE5rc29Tcl93cktrdWhTNm1waGhDN25kekNwMnlFVU8tWTl6SGVzdlRvd1VDRFVGOHZhd0VYdDZsS2ViMkRMWG9Wc25KSWVGQS1tYVRORWR1ekhlZE91d1dneGVIQWlIdGJ6TVV3dF82WDdzeVNNM2pNZjFEMFZjVlcxY0FPdnpZMTB2b0x6LXNPam16YXpaYU9LR0FDYkpzeElPZEFheWdYZGRzX21ZMDlIc3UxQVMtS1F2NkI4OFJrck5iWWN5cWxCZmZzZllBYjBzLUJlc2pDX3l3R0tOaVHSAe8BQVVfeXFMT1BaZWFFZ2xzdUt6RE9VSmNlWWZLVkctaGNPYU14bms0a0xlbGFOWENsTURIVGFHTHNPSVdIWEFDXzR6SWk2ODZtWUZlNXNLV04wOFR0RVlFcjM2MVAwVnRXcFhyenB3cEJ0TTZ4NnpOLXYwZHFsclJmTkN6aUoxOVFxQkQ5RDFFc1JYb2dQbnBJX0h3dGl6cDJkb0E4UnhsbUt0TU1aZU5LZG5qZGlyblNOZ3ptcUg0Q1FBNlZUUkpqR0ZhNXNxTjdXYy1KX2VsY0g4MmJRaGlKdDEyUnMtU29STkt4MWJ5eW1SNW1mLTg?oc=5",
+      "source": "ETV Bharat",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T06:41:36+00:00",
+      "publishedTimestamp": 1798612896
+    },
+    {
+      "id": "f94c65969c8c",
+      "title": "ঘটনার ভিডিয়োগ্রাফি, সিজ়ার লিস্ট কোথায়? রুবেল শেখের ময়নাতদন্তের রিপোর্ট পেয়েই রাজ্যকে প্রশ্ন করল হাই কোর্ট",
+      "summary": "Anandabazar Patrika Kaliganj Incident Update: ৪ জানুয়ারি পর্যন্ত রুবেল শেখের দেহ উত্তোলন বা দ্বিতীয় ময়নাতদন্ত ABP Ananda এনকাউন্টারে লরিচালকের মৃত্যুতে সিআইডি তদন্ত, ডিআইজিকে...",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNG1WTzVVRTByaHBiZGtEY1hac2szREVsVGhVWHJLcjlWSUZlcm90RVVQd2RYUVVINmZzVy1rbUUyQ2E5ZnQzYVBTc1FEZEpaQmJzUWxlM0NYQy02Z0d0SjZFdktma29JNkV5clRiWVlyWjlOTjdJWGRvS0RjZ09CUzhNR0hNSmpBeDdEcllHNnpCOV9vZGtRQ284Y0ZNaVozSVI3b3JXQmVhWndCb05xNTJRXzVMWmU1LTFWUEpfNDhubmFZVHJ3Wm1jVXFSVzM5dExIYjROZFJIZF9XZXhKRTZhdnRISzNqUGhsZ3VGV2p5R1dSSHBqR25RWFFJSGVtR2ZyUUItM3BUX3BlREFnZHFyN0Jqek9SWlE2R085d2xrUdIBpwJBVV95cUxPZDJxeF9Bam9aUlY2a3RVcmNpV3Y4Z2E4NFhDa2dHTldCS3MyRWt2ZUc5VmxtZ0FSQW1LYXVOZHZkV3dEVGoyWXlDUTcxYkllb3N5Z0R2ZWtwZkRZbUNWbWRjQkZVZFdPQUlzbnhQZEtSMnJoQ05HVkJ4UjB0YUUxWFlxWnhObW1RTjEzNUE4NTJUb3piS0luOEJoLWxGQU9EYnFRMGw1RTkyMTdRcHk4cWJDRk1LazU5ZGtueU9IX051T3VJdF9XbWVpWEh0NE9JTlhld25ZbzZRZWdoSVFOaUdmQmRmOGR6bkdWeDlPRm1SYk4zZXhTcHlVQlNKazBEU3RWWC1hcGhqNHk2bUdfRmY4aG4yTnI3dU5ScTJPNzRGT2c2Zk1N?oc=5",
       "source": "আনন্দবাজার",
       "category": "india",
       "image": "",
-      "publishedAt": "2026-12-30T01:49:04+00:00",
-      "publishedTimestamp": 1798595344
+      "publishedAt": "2026-12-30T06:32:58+00:00",
+      "publishedTimestamp": 1798612378
+    },
+    {
+      "id": "28870670eeb0",
+      "title": "পাক অভিনেতার সঙ্গে পাকিস্তানি গায়কের গানে উচ্ছ্বাসে মগ্ন রণবীরের মা নিতু! দুবাইয়ের পার্টির দৃশ্য ভাইরাল, ছিলেন আর কারা? | Hindustan Times Bangla",
+      "summary": "Hindustan Times থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONC00dTBCWXdQY2poN2EteGpuSUt3eEJ3QzNjVnk3ek4yaHFfWnRRMG1qRWxGR05PZ3A0UmM2cjdlV0VCeXM0bW1sTmNva0FuTndwUWYtODhJc3phLWpYS3ZjRGZmZk9YY1FnVXBkOFJva0pnTFRHWllIbGg1ZXRFczVzMXMzVVNRQWZ4djFlS3JIT1JEMlpLZl9LblV2VF9nSXlyMmRZYzJjR0hCaDJpUl9URHBiNVdLX1VmYXhGa2htVmVONmdtbkZOTFBtX21LdDN3ZXlHdXVVTmtzc0ppU3AyRURFa3Z5UHpuU1pBaklvSDR5LUVqOFRtNVRhYlZvd1dqT1pn0gGLAkFVX3lxTE5IV0Vpd0R5cmxKNmxIT3lXRHVnWUFWclk4TXZLTG42SEhBbTlGckRZeHFUbEVQaXpLaF85Wmp3R0wtNlhLdmtFcjBubXFaVTdtcEVEVkNDS0R3djYxNTRSR1R6WjhYQkl5YzI4bXJvM0J4R0h4cEdZRFpDdEY3SjRwejZpMkdyQXFyRm41UlNiUzViVVhwSmRneUdpY3dlR1dxY1VSM1JvT0ZfVDZDOWVwYVN4bVMyVTZVZ3A1cDRhNEwxNFRhZUtvZ3duaGtNWjNWOXpmQUMwUF94Q3VuT3g3TU5XRm5BMzlubzJaX1hjTjlQRktsYk5QUGgyTldnN3lZcVMwN0RIV19Kaw?oc=5",
+      "source": "Hindustan Times",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T06:15:38+00:00",
+      "publishedTimestamp": 1798611338
+    },
+    {
+      "id": "c4e9725031d0",
+      "title": "বিজয় হাজারে ট্রফির শেষ আট চূড়ান্ত! অপরাজিত থেকে উঠল কর্নাটক, জায়গা পেল বাংলা?",
+      "summary": "TheWall Vijay Hazare Trophy: বিজয় হাজারেতে আবারও শতরান হাঁকালেন যশস্বী ও অভিষেক পোড়েল, ঐতিহাসিক ABP Ananda পাঁচ ম্যাচে চার সেঞ্চুরি হাঁকিয়ে নির্বাচকদের বার্তা যশস্বীর, চাপে পড়ব...",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDRRdnBPUjlMTzh4aVNheWhEcWhHaGZONHp2eVMyRDFPdkdVMVhRdFBrR0Mwb25xd2QyTVRvM1dvbEc1SXJ2SHlIWnhxVlVETDd3T1hwMEtWUjlfNzQ0aHMxWFhSLVVFSml2cnQyLUJoNlhPaU55b3JfNE5jRGE5ZXhQZmd3eENlYmRJNm9DSEhiM2xRZVRDUERteHdsUGxlYTVycUxvQkZ4VTAwbWFCX0FLeEdHNDczZFA40gHAAUFVX3lxTE9GMUNIaTUzQkR6aUR1UlRiRnVULUp3Y0Z0NkZ6SHFTdU90V0xZZ1FVYmlvWVF4VzFmNGpRYmxCRE9qMk1SYnoxVktnbGo5djNfb2psaDFBRURIVjB2YTN2VjZYYUNEUlctRE5hTGFSQ3JfbjgxcUdzQkg5VXVBYmtlbXNMMEExcWlNTzdfSGRmYVJCaV9qcUF0V0VCVmZTQW5sM05sMkZKX1FFcWN2Vk5XTjR6VEtGbEdaSWxxbVNaSA?oc=5",
+      "source": "TheWall",
+      "category": "sports",
+      "image": "",
+      "publishedAt": "2026-12-30T05:33:05+00:00",
+      "publishedTimestamp": 1798608785
+    },
+    {
+      "id": "8e1c19b82778",
+      "title": "চিরকালের মতো থেমে গেল সব গান, সব সুর.., ২০২৬ নিয়ে গেল এক সুরসাধিকা আশা ভোঁসলেকে",
+      "summary": "এবিপি আনন্দ থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLThVTTJaSEhlWEd2N0FwVkg3YWVaemhBSFlHMDc4X2FGS0NnVWctN0xHbVh6aGh5X1pZSkE3XzdNYUlzY0JTVk16WThBVXpIeXdRRllMcy1aR1pyZVNzaVROLW1WS1JfV19qYlc2V3pRVktJVzhBYU5peUZOWjVianctaTRoQXk3YTIwV0lZVlNWMnRUdXFhWnVZNzBEdXJZck9VYkp3YmZqaER2TnlXTl9UaTROaUZFU1puajBZOWw2VWU5SHhtWk9mZmxFYWUtemdlcjd1Sy11YlFpWGfSAeMBQVVfeXFMTU5VOWw3alI2MVY2OGJyYUFvUkxIZlF2azNTTUl0NGxYVDhCNm03clZKVVJQMVpUOXpYbFo4VDA0eTk4WjJpczN2OXRkaFViMWppaG84eXE0akd4MFpncjktMkxQTktkTl9SSHFSUGJBU2twdHIyUUoyRG5NQkgyT1ZuUmgwMFJKTHozVU9FeVpiMlNpNXZaOW1sTldJTjdfOFhCMUV1dHNPMUU3ZlJnNGI1Rnh0dFdXV0ZmSVN0LVBnem9RcEUtS1VqNzJTWEVXTEF5V2ZXMWRJSXFYMWw0Q0pyOUk?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T05:32:19+00:00",
+      "publishedTimestamp": 1798608739
+    },
+    {
+      "id": "6c0526aeb5cb",
+      "title": "কিউবায় আক্রমণ: বিশ্বনেতারা নিন্দা জানালেও ট্রাম্পকে বাধা দেওয়ার লক্ষণ নেই রাষ্ট্রপুঞ্জে! বাক্‌যুদ্ধ ওয়াশিংটন ও হাভানার",
+      "summary": "Anandabazar Patrika জাতিসংঘের বৈঠকে চীন-রাশিয়ার তোপের মুখে যুক্তরাষ্ট্র BBC বিপুল সম্পত্তি হাতানোর ছক, রাজি না হতেই কিউবায় হামলা! মার্কিন সংস্থাকে সুবিধা দেওয়াই লক্ষ্য ট্রাম্...",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVZabkdBVXlWT1NRcjB3d0VMNWtGRGN3OS05Mjcxd3o4QXRJRWlfNTJZa3RTaGVuQlA4VWhTakwtbnM0T3p3UXZvQkE0aWxUQXNZTnJsVnhFRUJScFV2TWQ4c2RkNEVrbmh1QTNZNFNITFZwaUNkeWVrN2txVm9tam5oS20zNkQ4QXZYWUlmZnF0SE4tNTFVV1hLaDB3TG5vcVpEaThxTWJqX3NVZGNsM0dMbWt1TjQ3akhPaHRyOWVNNlVFYnllb2tIU3MxeDBHZ2tqOUZaNm1iejg?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "world",
+      "image": "",
+      "publishedAt": "2026-12-30T04:16:11+00:00",
+      "publishedTimestamp": 1798604171
+    },
+    {
+      "id": "066b530e68aa",
+      "title": "২০২৬ সালের সেরা ৫ ক্যামেরা ফোন: ফ্ল্যাগশিপ থেকে বাজেট-বান্ধব চমক",
+      "summary": "Techzoom.TV নববর্ষে বাজার কাঁপাবে ১৯টি নতুন স্মার্টফোন, তালিকায় কারা? কী ভাবে সস্তায় কিনবেন মুঠোবন্দি ডিভাইস? Anandabazar Patrika ২৬ সালে ভারতের বাজারে সেরা ৫ Motorola ফোন Najar...",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQNk1OTkdjZXZvdEM5eVpyLUFEVHI4aDFMc2tzUXRHSFpyM3BzTVViOW94cUVfekJGRXNTTXdWOGZYTXFTTTVhbGlJV1NadUdsRTJUTFFlbFN6SHlzWV96M1VhSjVLYzVlbEtCS09ZZFpWSlJ4dUJTVkxkSHloSl9FdzZ2S0k4X1NwcVg5ZHM4S3U5WGU4OVJ1bXlTWGlsQVBYQ3BROUZWTENRQ245UmplNTlQUzBuUFVjbWRKNFcwdm9nS1FXNEp2UUVoLUVYS1p1MjN4c3FHczRaVmZyWE5wTkRfUTI1a05mcmhHVjN2N2ZOQi1GbDAxTE84cmR0emdRVzRuN1R4TE9BeTlBcGhISGIwbUx2dFIwWUJSV3NuWGFBZVdnZUkwczVFUV9IMUhyNVhQaE95S3hFVlNPYXFBYU1VTWZXQVRPNFJieFlEVkRNZ21SeWVOSWhFZVRUcFNqU1k4?oc=5",
+      "source": "Techzoom.TV",
+      "category": "business-tech",
+      "image": "",
+      "publishedAt": "2026-12-30T03:58:54+00:00",
+      "publishedTimestamp": 1798603134
+    },
+    {
+      "id": "eaf2081de013",
+      "title": "ফিল্ম অ্যাপ্রিসিয়েশন কোর্স কী? চলচ্চিত্র নিয়ে পড়াশোনার সুযোগ কোথায়, কী শেখানো হয়, কেরিয়ারই বা কেমন?",
+      "summary": "Anandabazar Patrika",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVGsteng4eVVPOEdfT25FVnptQXJnWHJwd1lyM3NfbmN5ak5qdGstMnBvZTYyUzJJVXd2UVc5OVRvXzRkRUNxQW9VVVM0aWpKY09tbGhyTHlYZzlCOThJNFhyTmVvOVJKQURkcm8xQVpUMFpybEFlRGdWQ0tCMnVrTXNXa3RlWkxwaGg5U28zYjR3eHQ3cEI1ZWlZaFo5YjJsLVlVZk8xcmhFdTk4ZDFCMXVXR0ZCZ1JMWGdZU053WkRUMWEydEFPRXpJaDF1RWJ5SWtF0gHYAUFVX3lxTE41NVJEczMtb3lMRFFTMm1iMFdSWEhoXzg4YjF3bUJtblhyVHVXLS11dnRnQW8zclJQcVdUYmxvclN5akhzZkJyd0Z6bThxd3d1bllnNGR4TzRJRjFBLU00a1dhSjUwVlI2RTRQblR5UlVVVkswbVZmZWV0QzQxaXV5Z05vRkNxU1dZU1oxbXBJZWRHRmV1Um1yVGNzQjBla2xPclRsSlkzWUVOa1VITzdHUDlfLXRlVTdTWkJLV1NjRGM3Q2tYR2FYaHZGWWJMcjFYVVp5Ym1DYQ?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "entertainment",
+      "image": "",
+      "publishedAt": "2026-12-30T03:34:27+00:00",
+      "publishedTimestamp": 1798601667
+    },
+    {
+      "id": "eb19510ca5b0",
+      "title": "Weather Update: ডিসেম্বরের শেষে কলকাতার তাপমাত্রা ছাড়ল ১৯ ডিগ্রি! নতুন বছরে শীত ফেরার",
+      "summary": "ABP Ananda বর্ষশেষেও শীতের ছোঁয়া নেই কলকাতায়! তাপমাত্রা স্বাভাবিকের প্রায় ৬ ডিগ্রি বেশি, তবে রাত পোহালে রাজ্যে পারদপতনের সম্ভাবনা Anandabazar Patrika বছরের গোড়াতেই কলকাতায় হা...",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRjRqZWdldFlrWkZ2ZENhYWl0RG5iZkNhYm1fQnBmZVh5SDFuallYb1pSYmRZUW5PdDkxWkdjZkNPcXlpVldWLWNHNHFXQnFYLThMcm9Sd2ExNXQwR2oyMXpqLXFQeWRhQ0pEYktJWk4zcW81TGxoUEY4S19GdGVIdzI5dUdMLTRxWUREbXMtMmE2cDVNU1FRU2lhTVMyR2RVREZkMmpDTkxjRmNSZzRqSElzeGdGeEVaMEpBLVQxY2dZR3hHZ2JlazV0OWRGTFdRU3pHRkluOVNkblV0YThNX9IB5gFBVV95cUxNdFlLNkltSmhMT3BXMHNsUW83OXl2b0poU0U5Z2tKdnEzeV9YWVdtMlYzSkxBWWEwd1I1amFVb0JTLUVqa3BYTDBpLVVIYkZiQVNPU0lZeXU0enMzamsteUtPeUZMY1puZ3pjQS1uSHNCUWtQWFZMaEhtSUtLYXptNDVVRVZUNnhabG9WNkFURGVjWFhEaU9MNDNtLS15S0FwWUx3X29rZ0NhTjJzdkNYZkJCbk9aUHQ4QXlmOEZfWkM3RFlxUURjV3c1bl9iYllCNHR0YkpCamVqTXBfbk4zY3k2ZDQzQQ?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "india",
+      "image": "",
+      "publishedAt": "2026-12-30T03:21:11+00:00",
+      "publishedTimestamp": 1798600871
+    },
+    {
+      "id": "f41eaeffa555",
+      "title": "কলকাতা, Wednesday, 30 Dec, 2026 | রাজ্য - page 3",
+      "summary": "Anandabazar Patrika",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aeENETTVobVFfMEdWYWV0YkZvYU1LRl9EWWotM0N5QXI3enF1dHRLd1FfTjlEQV9wb2J0WWdQa09SYWJqLVNndC1HNlZxaE81RU5YQjk1eVRSME1KcTRpOGlRZ0VXbml4VkxLclItZ1hVLWVZX2tzRUJQWQ?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "west-bengal",
+      "image": "",
+      "publishedAt": "2026-12-30T02:58:49+00:00",
+      "publishedTimestamp": 1798599529
+    },
+    {
+      "id": "b56fdca2f3bc",
+      "title": "Avalanches and Landslides : ভয়াবহ অবস্থা কাশ্মীর, লাদাখ ও হিমাচলে, তুষারধস-ভূমিধস ও বিভিন্ন দুর্ঘটনায়",
+      "summary": "ABP Ananda তুষারধস-ভূমিধসের দাপটে ভূস্বর্গে পর পর মৃত্যু! আটকে বহু পর্যটক, রইল বিপর্যস্ত জম্মু-কাশ্মীরের ছবি Anandabazar Patrika আটকে শত শত পর্যটক! কাশ্মীরে ভয়াবহ তুষারধসে মৃত্...",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV1k5RUFDOUU2RlhTVlgweHA0Y0JjeTdSUDQ2YTVlNTdnc19JN1puOXB1cHE5RFU1TDZFdmZlRDhWNm9qYmY1UmgwNGl5QVYzS216SE1FdGpvXzgxTzAtM2RUZ2dFNmJfVnVSQkljM01HNVZBN0w1bU9IazFZcmFJemRfb3Y2UjNNSEMyZlRmaEZrSVlzbGt1T1FVTVVUa2pNa2dFWlZaOFJCV0VIWDNCck1jdG5ObHdWbG0xQ2IwSjZqem5NTUxfdjR3QjhDSUI1OGFGRmN6S1MtTDgyQnh1cXNnR25nbHkyajJ4N0Q0RTBHZ2t2WWpvTVl5eEFiUWNRbjdFS2RSVlZZeXlpMEJFMjN30gGXAkFVX3lxTE0wZ2lxUHl5dl9zN0k3d3AwXzJlSVhpZ0w5LUhIUmRyMEVIeDdBOV9GbjFkZVV3VU9DYV80Wm5OZ3dJWFlVaDZrS0dzcGhYdWJVUG05VzNla3ZzSlhvRlo5enRmVEJQNDlFSEVYMGtUQkhDVUdaR0EzVTBHaEcyVWt5VkZ1OXl4Z05fZThoNTBELWZZOGlLTFhmT0tqaEFub21Vc1BuMEJMQ2xSOERNVTIwOS1Ea2xwUnRGd2g1WWtiSkpvdWw2OXNLVXBvV0ZiUHpWeXJtU2FiOF9mUVdoR000ZExkbG1vRWhwcnczeldZdjcxYWV2MFI0a3pHSl93cHhOUy16eC1iY2RzQWUyczU4T3Rqc2liSQ?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "india",
+      "image": "",
+      "publishedAt": "2026-12-30T02:40:26+00:00",
+      "publishedTimestamp": 1798598426
+    },
+    {
+      "id": "d96f338362d7",
+      "title": "বাংলাদেশের পরিস্থিতি, হাসিনা-বিতর্ক। কাশ্মীর-লাদাখ-হিমাচলের দুর্যোগ। ঠান্ডা কবে ফিরবে। নজরে কী কী",
+      "summary": "Anandabazar Patrika আজকের জাতীয় খবর: সংসদে সংরক্ষণ নিয়ে বিক্ষোভ, রাজ্যসভায় রেলওয়ে সংশোধনী বিল; শেখ হাসিনা কলকাতায়, সীমান্ত পরিস্থিতিতে নজরদারি AIMA Media খবর দিনভর: ২৮ ডিসে...",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjJid1BVX1U3Ujc1VFE5QUZ3NHNKUTNlSnd2ZHh6SlRLV1Jld2ppVVl5dTRuMldFTjNDNGNmSmlOaHE5cDltTzBGd3g1Zi0tUkZXdTlrM3pMc3RUdEY0UHNzZjBDT1IwaUFpTkVoRTRDU2MyRjBudUpMWENOSFNLSlRwS0V4MU1UckY5TjVCUUU2anPSAZgBQVVfeXFMTUtZaUJZUUFDRnE0d3hRaW1KWGZQMjJ0M091VXRzc0FfbU9QczRTRVJEdElKaGwxMjF3NmF2dGZ4anNZcllWQmlUYWZ0VHVvYW12X01HYlpYQTA3cVRGV21FY01PcFNHdndoMDBqc1EtLW9LTDFXT1FZeDBtZTBwdTJaa05Zcm1rOV9hSm5nREJ4WFVBZnM0bXE?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "world",
+      "image": "",
+      "publishedAt": "2026-12-30T02:24:49+00:00",
+      "publishedTimestamp": 1798597489
+    },
+    {
+      "id": "0c2d75363510",
+      "title": "ধৃত টুলুই তল্লাশি চালাল পুলিশের",
+      "summary": "Anandabazar Patrika ‘যে ঔদ্ধত্য দেখাবে...’ পুলিশের তল্লাশি করা টুলুর ভাইরাল ভিডিও নিয়ে কড়া হুঁশিয়ারি মুখ্যমন্ত্রীর TheWall এবার তবে কার পালা? টুলুর গ্রেপ্তারিতে থরহরি কম্প জেলার...",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPalJjRFNzWTE0OG44cVF2ZUdycm9IRHBfWGM2UkVOV0NtWjRRRlQyZklmVnFCZjRlQkw0eFluMmlLdTZJWVNBRExXZHpLQ0hSR1BkcFl5Vzg0Z3FScEdaXy1LaTJUWlo2Ylk0VXJSdWlMT1ZsdDZrNlR3ZHF1UnRDQzg1TWppT1hJVEQ1UUw0QjJEenZzdUFPNjBGTTZaWEZBTXg2dE1saGFlaTVibWhPM0pnTVZ2SWlqZGh5WGx2TjltSjFxSVBIZm5DQTBGTGdl?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "india",
+      "image": "",
+      "publishedAt": "2026-12-30T02:18:42+00:00",
+      "publishedTimestamp": 1798597122
+    },
+    {
+      "id": "c70735e51a62",
+      "title": "বাম শ্রমিক সংগঠনের ধর্মঘটে প্রভাব আংশিক",
+      "summary": "Anandabazar Patrika বাম সংগঠনগুলোর অভিযানে ব্যাপক ধরপাকড়, লালবাজারে নিয়ে যাওয়া হল শ্রমিক নেতাদের Sangbad Pratidin রামপুরহাটে চাক্কা জ্যাম ঘিরে রণক্ষেত্র, বিজেপি-সিটু সংঘর্ষে আহত...",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc05melRqTUxQTzk3a2c2Q19ubWZ0bTJieXg4a1h3MEh0S19maFNBQ1dqT0syZnZqclZXU0J0RXpCbmtSVjNnUFlCR3NrdURLMmM3N3JMTFZ3eTFyd2YxR2owRmk3bmNHWDFLRzdWQjEza255dHM3RExZbFNYNWhPWUlLSDFQaVNVSG85SkJfcUctektSRlBmOHhCS2pjMHZManNiaUhUSDNRUmdpM3BBVVRnQWFfWHotZWxqN2ZCSmw5VGs?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "india",
+      "image": "",
+      "publishedAt": "2026-12-30T02:09:43+00:00",
+      "publishedTimestamp": 1798596583
+    },
+    {
+      "id": "a22306a7b522",
+      "title": "Xiaomi 18 Pro-র পর ১১ জানুয়ারি ভারতে লঞ্চ হচ্ছে Redmi A8 Pro",
+      "summary": "Ei Muhurte ১১ জানুয়ারি ভারতে লঞ্চ Redmi A8 Pro 5G! স্ন্যাপড্রাগন চিপ, ৫০MP ক্যামেরায় কী থাকছে নতুন? Najarbandi Snapdragon চিপ এবং ৫০ MP ক্যামেরাসহ Redmi A8 Pro 5G-এর উদ্বোধন ১...",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkplcEtsMmFwaUNQem91ekxDVjU2VEtGYUVTTFVUb243b2FYUHdZZnFXQkFaUHptMGhVNHFkeFdmV1h2akhuUEp3b2lrcE9haGVyc3VEOWttSGllN3FiM0hhY0xGNlJaY09Ia0stZVp2dmh6dGZGbktmdS0xU0ttVUdPU05yOE5sRkVZSFpwcFBuVU16Sy1OSGtabEFYMjJRRzJQSTBHVFN5cHh5bnVxM2dvN09TUQ?oc=5",
+      "source": "Ei Muhurte",
+      "category": "business-tech",
+      "image": "",
+      "publishedAt": "2026-12-30T02:00:00+00:00",
+      "publishedTimestamp": 1798596000
     },
     {
       "id": "855a869d1337",
@@ -115,6 +479,17 @@
       "publishedTimestamp": 1798593360
     },
     {
+      "id": "a3d39ae0e83f",
+      "title": "ভক্ত-উন্মাদনা বিতর্কে বিরাটের পাশে পাঠান",
+      "summary": "Anandabazar Patrika Irfan Pathan: প্রায় ৪০ সেকেন্ড ওকে চোখের সামনে দেখতে পাইনি, বাবা হিসেবে হার্ট অ্যাটাক ABP Ananda ভিড়ে সন্তানকে হারিয়ে হার্ট অ্যাটাক হচ্ছিল পাঠানের! কোহলির পর...",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXpYdXhyUWZKTUlRYmJNTFR5dVlTcF9zYjY4TGdfdl9WNU44R0lYU2lsbGR2cHZkQzliX1Q4MWNSbElPbWJ4TVo2V3JjNC1RSkxQM3RmVnloRjVReGJYdVNuQXNOUUFCd3RBVUh2Ul9CcDhMbzJhMWROYXVQMU5SbTRfWnl0aUE0WF8tTFBIU1pONU9zeXlWekVqQ0dHRmc?oc=5",
+      "source": "আনন্দবাজার",
+      "category": "sports",
+      "image": "",
+      "publishedAt": "2026-12-30T01:14:38+00:00",
+      "publishedTimestamp": 1798593278
+    },
+    {
       "id": "0b3fdac2c356",
       "title": "গিল অস্ট্রেলিয়াকে হাল্কা ভাবে নিয়ো না: সৌরভ",
       "summary": "Anandabazar Patrika Steve Waugh On IND vs AUS: ফিরে এল সৌরভের দেরিতে টস করতে আসা প্রসঙ্গ, ভারত সফর নিয়ে কামিন্সকে ABP Ananda অজিদের বিরুদ্ধে আত্মতুষ্টি নয়: সৌরভ Bartaman Patrik...",
@@ -126,37 +501,15 @@
       "publishedTimestamp": 1798590822
     },
     {
-      "id": "ecbd4eb50578",
-      "title": "আজকের দিন মকর রাশি- ২৯ ডিসেম্বর, ২০২৬",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczhzb3Z1QjloSk14TTV0eTJTT3pxOFd2UW5WSzlnTUs4ZWRaYmd2aVd5anRKcTdhcFhieTFMdkc5THhfYXhQTUYxcGVYSjc3X1B2X29UWjRZcHJ6U0hmUXlab1JGVXpmRXRoOVhSOF94dk5WZVcweEZ5MldPcTdYQm5kMUhfRERPTDdPN1hQV1ZXSzlrb2VrM0VIQ0J3UmkyUllPbWk3LXpzdkwwNVVBaFpMZ9IBuAFBVV95cUxQZzdxTTZ1SU1KbHA5a1dxcEdfNUR1Mzh0cFBibl9rS0xmYnVGM0kyZDUwd3k1cjlOdFRaRU9wMlcxdGwxYVcxdXQycWx3ajYxOHE0bkJZQjc1dTlkLURpMGZGZzlKa3VRZnJjcl9DYzFaOUJpU3NBbjh6UlZPcmplb3RZdElxWWpGeldwa0h0ZzZicXBUR0ZxWDVFVkRsRW13VlRYVWVuM3Vkd1lUUm9Vby1yM3JrSmh5?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "west-bengal",
+      "id": "35f86e8e9416",
+      "title": "Vivo X500 Ultra: আসছে ২০০ মেগাপিক্সেল পেরিস্কোপ ক্যামেরার ফোন",
+      "summary": "Tech Gup থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVS1yWC1NdXBYUkEwVzN4ZDhMUGlEdTEwYnJRbnRTVUFHbDhLTTllbkF1RU1oOVYweVBmSDF3NlcxX3d0WUI3enVyd2t2T1Fyai1rSkRUanZQVGxXeThJUWlhU182Zm9iaTJYUnNEdGtiQU9SOFZyNG5iMEhoMGppSWxxSzVLZk0xSUdFd09qSGpzeVRIa3fSAZsBQVVfeXFMUG9wSjRHR3NKSGFobWdMa2g0VEU3algzZFFPR2JrQXdzbGpnYkFwcE5BZWlKUnkybFFHLVpzdVVWSFozWXdTV2dYSi1CWGxCT0ZINEYtNkpKUFdiLVFKal9zWnN3ak9fNFNSN0JNeVRiU1JlY0w1cFJwYkNzbm1wcS1pYmxEV0RGOGc0Z3pWUEFxM0R3RUtMY2VPQVU?oc=5",
+      "source": "Tech Gup",
+      "category": "business-tech",
       "image": "",
-      "publishedAt": "2026-12-29T19:47:25+00:00",
-      "publishedTimestamp": 1798573645
-    },
-    {
-      "id": "1b690aa0bfa0",
-      "title": "বিরাটের পর ইরফান পাঠান, ভিড়ের মাঝে ৪০ সেকেন্ড নিখোঁজ ছিল ছোট ছেলে সুলেমান",
-      "summary": "Aaro Ananda ভক্ত-উন্মাদনা বিতর্কে বিরাটের পাশে পাঠান Anandabazar Patrika Irfan Pathan: প্রায় ৪০ সেকেন্ড ওকে চোখের সামনে দেখতে পাইনি, বাবা হিসেবে হার্ট অ্যাটাক ABP Ananda ভিড়ে সন...",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVpxM1RYU0ZteERDUXhNWGlIczU2T0FKQzBVWXlXczdyNEx0aEI3UlduNGtwUXBLbV9hMVZiYnJ6Skk3WEFQWDlMa0Q0cWlWY2p2MGEwQUdSc0MxMk5OSndHeElBM0pYU2tfdU05VzNqdm9HZDRXSkU2SzFBNTNYVHZUMEQ5RFRpMEI3RkIyb2ZVTThWYXpRYVJXSUVXdkdndXRGaVVVeDhZQ2lYaVlIYTFB?oc=5",
-      "source": "Aaro Ananda",
-      "category": "sports",
-      "image": "",
-      "publishedAt": "2026-12-29T19:32:35+00:00",
-      "publishedTimestamp": 1798572755
-    },
-    {
-      "id": "848411efe2a4",
-      "title": "মুখ ফেরাচ্ছে বন্ধুরা! রাশিয়া-চিনের দাবিতে বিশেষ বৈঠকে রাষ্ট্রপুঞ্জ, কিউবা নিয়ে ট্রাম্পের উপর চাপ বাড়ালেন ৯৫ বছরের কাস্ত্রোও",
-      "summary": "Anandabazar Patrika ‘আমেরিকা যেন ছুঁতে না পারে, তোমরাই আমাকে মেরো ফেলো’, পরিবারকে নির্দেশ রাউল কাস্ত্রোর Ei Samay বয়স ৯৫ বছর, তবু কেন যুক্তরাষ্ট্রের টার্গেট AwaazBD যুক্তরাষ্ট্...",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUo1LW1kWV8zbG1hWk85VFZNSjl1Y20xeXBka2lrRklCZ2dSMFdLU0xaOXBqZ0VoNXhQbW1YVUdkLXlTVlJVNEJTWFV0cXRHbjltNmZHaEwtcUxRNkNkb0hnSlA2RW1TemJsVXlRNjloYnh6OHRhaDBNYmNhakJiMEozXzU3dXZKUFpwbmJTV2NWTk92bXZRX2JKSkR5Z2JvSFA4RU9TZUhFNzR1STRreFdwdjFXU19rb3NXbGNnT3BERW1heXdudHJJcVd6X2xmVTFMbTlRVF9EbEdoZ1Q4Y05xV3VfZHN6bWZxUkJON1c0bWFWeG9LbnVXdkdjQdIBgwJBVV95cUxORG42U2NscEhDc2h0QngxcDJMV1JVNThCQ0JPQ0xCZ1JONGJ0MEZIM3EtU2N2clg1ZURpZnBzUThWSkczVkltdzVMWks3Zmt3VU51RjdXWm1RVFFfQ0szSWxORmRZNG9ac25ObmpnQ1g1RkpWSWZEcEJnTE9xTUJSMklrX2ROaG5pZEUzTWp6NDk0OHJsXzg5Y0lQZmxyN1pjWm50VXVobDMwWjhKSjRBa0dfZXZRbkhtNGh3SmRsakJMLUtNVkVYY05xNktrX0xfQTk1TVVZRGZwYkdDQ2RLRm55b0lfTEkzRnBHZ2ItWXlDNHl4MEtjS3JaWVp3Z2gwaV9F?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "world",
-      "image": "",
-      "publishedAt": "2026-12-29T19:16:00+00:00",
-      "publishedTimestamp": 1798571760
+      "publishedAt": "2026-12-29T18:52:11+00:00",
+      "publishedTimestamp": 1798570331
     },
     {
       "id": "a7f2d7f5c032",
@@ -168,28 +521,6 @@
       "image": "",
       "publishedAt": "2026-12-29T18:34:54+00:00",
       "publishedTimestamp": 1798569294
-    },
-    {
-      "id": "90bd2236083f",
-      "title": "নিজে কোনও দিন বই পড়েননি, ৪৫ বছর ধরে বইমেলার অবিচ্ছেদ্য সঙ্গী মতিলাল",
-      "summary": "এই সময় থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRTcyWEtGMHhqeEFsdmZ4Z3kxU2pvb0tTMGR5NzF5ZDBBRWExS1d1SHIzTk9lVEEwRW9nejEyMG9mWjZBUFhEV2NXU1plZHF5R0hzcENjWVRHbE96Z0Zwb0Q5NHd2cEpDTmhUcFk1Z1BmYmpwMUx5bU1SemoxaHV4c1gybXd5NVJBS1RldEdkWmNYcVB4dkdSelRmNTlyaHptRDE1YzctRXQ0bFFzWVYwSmgtVlV1Y0gyMjdWb2NfZllQWkxIc2FFOGdPQjE0eTBBX1RoQ3Q2bjZJcWRCSDNIUWdVd2FUUdIB8wFBVV95cUxQWjlBZEEyY3N4UjZ2R0NEY1pwVXZzZUYtb0x3VlRTMVp3M2lLekRnV3JJOFFvWm9LY2FoTUdlZDJuaGtEcU1JVXdNYmFHSEswdm1rS1lKQmlocVNkejZmOTRhdXlYdkhrY3ZuQVZWMnFKcEdabXBOall0VWFxa0xmRDY1RzhteWZTalpiWVpOS3BVRmZlWllPOWFpMHhYUjdwc1BlOE0zUlBxMFVLUElwX3Mzb0ZQWmMzS0ZsQm5YS3BlemI5YndIOVlyZFd4SlBHMERhZlNidEU1UWJ1a0tJUWh6ekp6N2tFUkQ1Z0ljOXRiMEk?oc=5",
-      "source": "এই সময়",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T17:18:29+00:00",
-      "publishedTimestamp": 1798564709
-    },
-    {
-      "id": "91e399aad905",
-      "title": "Weather Tomorrow: বছর শেষে জোরালো কাঁপুনি কি ফিরবে ? নাকি অপেক্ষা নতুন বছরের ? শীতের পূর্বাভাসে",
-      "summary": "ABP Ananda আবার ফিরবে শীতের আমেজ! এক দিন পর থেকেই ঠান্ডা বাড়বে কলকাতা-সহ রাজ্যের সর্বত্র, পারদ নামতে পারে ৫ ডিগ্রি Anandabazar Patrika Weather Latest Big Update: চলতি সপ্তাহেই...",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdU56elVYMl9mbllkSnNzem5tX215VURzdE9jYThpRW9KWVRibG9lcF93OWNsOG00c2ZTYjRuUXRlbXFMcFFRWl9qeFNFdFU2VUQzZkpsQVdPSEFjdkZGcXBQNjJtRUNNbll2MFpWdFBpUkFGUHRHNVdoNEhudGtKWW94bmVSUzgzRjBpNk5vWDBZNjJpN090UFM2NnhzZWlveTBHMWNsaVUydVhrUUh3cFFXdWREMm9SVVJsU1VoUjRtVlRCQTM2TDB5WjNNMWUxRTRJckl4bWtreGVudXBfQTV4Wk9kdEJjRUc0akJQY21XSENtaVNmNFZVVGU1Zmx2dUl4N3hZTVZwSVRIMjlTSGphNU9aRF9ycjUzREd5Y1VGby1XcVdyRTB3cmMwcjhDbTlSStIBugJBVV95cUxPRUtRS05XUlBKLVBURU1BYnM3MXhPRTJ0bnpsMDd6RHlDaVZVcm5JZDNNQWVUZURTblI2QlpBR3hVUTdDWUp4cUhDQ0dlLVR2TzhpXzZRaURuNzFrQ3N6UDh2M2NqWmNtRkVJUmFpLTFDQ3p5RTBwSE5lUkROZUVDWmNmMEdNTEt1VkI4MHRBUE1Ka3pPMXlfb1kyYjJGYkl5V2VQMm1mRUtXbHNRNENvVEZmOWVuUzV3SkJfbnFBZkJFYUt0X014ZFdLdTV4Y1BXOHdtY1FoSFI1cm1FS1VLb2ROYzBoOHViTENFbG5neUItUzVIOHBBTnhFRTJ4Z0hkOS1vQVY3amxiQ2FTUjZudTMxQ1ZTcmM2REtvcWd0TlpUOTduOTdUeUdHSjRQSEM5VFU1c0pOWUpNdw?oc=5",
-      "source": "এবিপি আনন্দ",
-      "category": "india",
-      "image": "",
-      "publishedAt": "2026-12-29T17:06:01+00:00",
-      "publishedTimestamp": 1798563961
     },
     {
       "id": "67238fc5380c",
@@ -225,37 +556,26 @@
       "publishedTimestamp": 1798561260
     },
     {
-      "id": "f4eaa32aa5c0",
-      "title": "আজকের দিন মেষ রাশি- ২৯ ডিসেম্বর, ২০২৬",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVRVblpfNEpIOXZ4UWw1a0ZGNndLYmVVZ2FyaDNTZ1B1ZnBhVlhiZjhBUlZTd1hja1h6OTUyeUVMMGFhaVJ3VmRPemJDN29DR0czZ3dFS0ZlcWVuRGo4VmhtYjZFQk5NMmhiVUR6RF91dF9heGFNNnNiUG5CZnh0X1VjNUhNTzJhaFM5ekFiQTVkaUFNdnBqdjg2SDRGcUs5Y1ZDRFJaOC1OWU1K0gGyAUFVX3lxTE4xbHVVTldjS3dDUnBuZlh3X2pBR084REZNbFlxZldad1ZNY0pOSzVmOThSTjRUTGN0dGhhN1ZXQTV4QmtFbk11M190NW92QlJfU1BERm5sanpIbEptTlVzNGQzRGxpU1JudUFjTVhJNGdrU0Y0Z09tSWIwdFR3UmJVSEV6bXIyOERuSU95Vnc2dk1PRTBtMXdKdm9LbTBjX3hPOWZoTzRwQ2g0S1FoYnNVX2c?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "west-bengal",
+      "id": "7470e0f67a40",
+      "title": "প্রত্যর্পণ অনেক জটিল, হাসিনা স্বেচ্ছায় ফিরতে চান, সেটা অনুসরণ করাই স্বাভাবিক: ভারত",
+      "summary": "প্রথম আলো ‘বিপুল গর্জনশেষে শূন্য বর্ষণ’! নিজের সমর্থকদেরই কি বিপদে ঠেললেন হাসিনা? নানান জটিলতা বাড়াল পেট্রাপোলকাণ্ড Anandabazar Patrika Sheikh Hasina : ফিরতে পারলেন না বাংলাদেশ...",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13dWJDYWoxZUNCVlhUMlFMdUFVNmlxQUl2b2tBalhCUmNxRW9FTjJwclNxWENFUWY3bzJ5YjhyNGEzWU9JbzhzSmlHTk5UeDBWd1ZaRm5DX204RTda0gFqQVVfeXFMT0xPNGJpY0FnZFYzTHpXV2pLYURUQklzNDZpUE9CSmFjUXo1NmpHcE5feDI0M3ZNQVRlbmpEU0h4ZGxwNTFtODQ2LXozX0RoN3FneThMRV9TX1RKQ2hmMV8tOFdoMFFndFAtdw?oc=5",
+      "source": "প্রথম আলো",
+      "category": "india",
       "image": "",
-      "publishedAt": "2026-12-29T16:20:55+00:00",
-      "publishedTimestamp": 1798561255
+      "publishedAt": "2026-12-29T16:03:46+00:00",
+      "publishedTimestamp": 1798560226
     },
     {
-      "id": "5d9e4acffb52",
-      "title": "Kolkata Accident: আলিপুর চিড়িয়াখানার সামনে ভয়াবহ বাস দুর্ঘটনা, আহত ২০, সঙ্কটজনক ৩",
-      "summary": "ABP Ananda হাইট বারে ধাক্কা পুণ্যার্থী ভর্তি বাসের, জখম বহু Anandabazar Patrika জিরাট ব্রিজে হাইট বারে ধাক্কা বাসের, আহত ২৫ Bartaman Patrika চিড়িয়াখানার সামনে ভয়াবহ দুর্ঘটনা!...",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3dYVFd0ZWFNSk9QcEVISDZMWm9CR3RMRUVXdmI1TUpMWmJhcUlPRTF4UFdQTDdnX3hJbjFtdUhRdGRQSjlHTXpfZWh5aFBFMmtsYWpPcW9zNXFjcmRZUGlIbEFKcXc1NVh4VnVwNWw1VVZZX3p3NW04cnJrYThlaWlkd3lFY05vMmM0cWMwWEZnUGk4MHVJX250ejJ1MmtfQzBPS1dTNDluU1ROdXZuUlZ1OGROYTd5aVZGR1FTMlJYak1tVmFxUGhPNNIB0AFBVV95cUxPTFF6Wm5pR2RoMDNDQV94TzdIRjhjVGVXSGtXMWRXRk1STzE5dGFzWDljbENSSXVuRXhTS1pkOGptb0JlZW5GaUtJX2E1b3R1U0cwWUJ3YVgyVFNFSkpVeVJVTkJlclRLSkI1dC0zZk1td2kyWno5cUEtZEJaaXRZaXJmNThLVmV3NmM1TWFlTnZqQThOQ1VnWWk1ajVDbk9tUl93N09CeGhUbnhubjJLWUpMTTFNYnRKZG5zcXEyRTZxcGxNV01RZGVhYWwtRmxw?oc=5",
+      "id": "643618a5802f",
+      "title": "Mohammed Shami: চাকরির সুযোগ তৈরি করা, শিক্ষা, স্বাস্থ্যের গুরুত্ব দেওয়াই লক্ষ্য, দায়িত্ব",
+      "summary": "ABP Ananda ‘বিরাট, রোহিতরাও তো প্রাপ্য সম্মান পায়নি!’ রাজনীতির ময়দানে পা দিয়ে ভারতীয় ক্রিকেট বোর্ডকে নিশানা শামির Anandabazar Patrika Shami Haseen Jahan Contest: রাজনীতির ময়দানে...",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQejdxa1V1elBGLVk1dF9mRkxjam1ESUtWdVFwN2xrOWtHSWcxV3lFMVZsWkJyRnprTVdQRGZuUjZzcUw4YW1scEM3ZGo4cHVONmJYTFpiZE1TR1IyVHM4QkpDMVd1cVZibW13czNadEptWjk2ZjNBWmxVWmJpTklWU2JpQzFiVWdzNVJEQ1VNbGt0TFhxZTlwY1VRY0dwVXdKV016Qm4waXI0VDlTNWx2MnJqTUhBS3dReVJNLUJSQ2s4X21RYW5BaS1R0gHPAUFVX3lxTE15RWR3bUVhRTMxU182Sm9NdXV6UGtyTEdrZm9GTHF3aEVpU1BseDY4TEdVXzBweklTVEtocndqNXdWWVBuT3B0Qmhhb0hNRzE0d0kyT2F1LXZJektSQ2FQcjYtblpwcExWdHY3Y0YwSEdZNmo5cXJxUG9VZm5pZmtsSEhuYmI1WFdlZlhMZV9CSmx0a3BiSVZrRVdPbUxuVUhiQmpOajRVQnJlUFJYbHkwTDhMMGdGNEdnVjdwLU8yeVZJRTU4bWFzQjZIam5WSQ?oc=5",
       "source": "এবিপি আনন্দ",
       "category": "india",
       "image": "",
-      "publishedAt": "2026-12-29T16:08:29+00:00",
-      "publishedTimestamp": 1798560509
-    },
-    {
-      "id": "71f607a11599",
-      "title": "বিতর্কের ভয়ে ‘কফি উইথ করণ’-এর শুট করা এপিসোড সম্প্রচার না করার অনুরোধ আলিয়ার?",
-      "summary": "Aaro Ananda ‘বিতর্কে জড়াতে চাই না’! আলিয়ার অনুরোধেই কি কর্ণের সঙ্গে তাঁর ‘কফির আড্ডা’ সম্প্রচারিত হবে না? Anandabazar Patrika কফি উইথ করণে ভাট পরিবারের গোপন আড্ডা! কেন আটকে গেল...",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUmcxc0hpT0N0U0xCZl9HS0IxVVZxUk5YLUg0YnNlSHhQN1hKN0luXzY3LU5wWHRXUXBnWXdiVC1acjRpY1NybnRFYTdrdDhDUi1LNmRqV0VkX3NKUVFwZHNHR2Z3YllKdDFCbGh6Q3EyMkZCWHhsQTd4U29NdkpTQzdEMHBfOVl4NXhwbUtXaUJ6ZXVEWThZVjlXMVVXRThtSDY2NlluN1pXeTZKalVwem9vR0VUTzZlUTcxTWNFaEc?oc=5",
-      "source": "Aaro Ananda",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T16:05:00+00:00",
-      "publishedTimestamp": 1798560300
+      "publishedAt": "2026-12-29T16:03:34+00:00",
+      "publishedTimestamp": 1798560214
     },
     {
       "id": "357c4c5c8b4e",
@@ -269,48 +589,26 @@
       "publishedTimestamp": 1798559280
     },
     {
-      "id": "867c4d7c1e48",
-      "title": "Moubani Sorcar: দাদু হচ্ছেন পিসি সরকার জুনিয়র, বিয়ের বছর ঘুরতেই ছোট মেয়ে মৌবনী দিলেন সুখবর",
-      "summary": "TV9 বাংলা থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3piSzl5a1N5aUFSSDM5YXpyZmpnNXZOQXVvREJjTVRCR3Bub0hmN1c0ZkMyR3V2ZkctZ2xhZlBUM2g2RzdqNHc5eVZQNlRZVHg5eElBaHRjSElnQXJhUzNNNFNjZkx2WUF1bk1fLUV1MWpDWVRrd0wwRnZZOFN1bElXaDExYUY2SXVjRnZ4MnQwUnIzUS15RXpMVUFaeGEtWHpnMU9NWVRFT3djWjgtaGczNlJTQQ?oc=5",
-      "source": "TV9 বাংলা",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T15:39:15+00:00",
-      "publishedTimestamp": 1798558755
-    },
-    {
-      "id": "a46127887f73",
-      "title": "টুলুকে সঙ্গে নিয়ে মিনার মণ্ডলের বাড়িতে পুলিশের তল্লাশি অভিযান",
-      "summary": "हिन्दुस्थान समाचार ‘যে ঔদ্ধত্য দেখাবে...’ পুলিশের তল্লাশি করা টুলুর ভাইরাল ভিডিও নিয়ে কড়া হুঁশিয়ারি মুখ্যমন্ত্রীর TheWall গ্রেফতার হয়ে গিয়েছেন, আর কিছু করার নেই আদালতের! টুলুর আ...",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWRFOWlNN3hNYzl2MG1oNFZNTzRtSjVNYVFlWDRnaUpZRTlEdGN6NlJIQTBlYlZ2aER0b2M4bWRWQzlfdzJWVDU1LXFDWGpKbjZheGxMajhSRFFSVnotRXhveE9PaFJnSlhtWGhieHVDQUNIZGNVc09GMUVoS2huRHhBQlVWYlQxSG1Oa0FB?oc=5",
-      "source": "हिन्दुस्थान समाचार",
-      "category": "india",
-      "image": "",
-      "publishedAt": "2026-12-29T15:36:02+00:00",
-      "publishedTimestamp": 1798558562
-    },
-    {
-      "id": "96a72fdf26e5",
-      "title": "পুরুষদের থেকে একের পর এক অশালীন বার্তা! বিপরীত লিঙ্গের সঙ্গে সম্পর্ক নিয়ে হতাশ কুশা কপিলা",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbzd5OE5kVElnS21yaHBZcHBDNWRTb1B3SUtmM1JSWWdzZWdHUVFKbXhZdXVGUzZGeE1pbmZYYkZuOG9xQjAtYUE3YlFYNkFEa3ZyVWpPMDZUcXV1a2pjc09wWWViUkVDUzBVdkFzOHFJZEx0R0RDem5MUGJiUEVmaDdsUnBXOHNlQVBVZzJSVTJnczk0ZG5zMFVnT1VCT2NjN2k5d3VwVmRCa1R5d0hRR2Roa2dHazM5VThJamphWUZTY05wenN6NWd6aG9NMm1BNFNsY0lSakdtbklB0gHiAUFVX3lxTE1sbDhPT1lfaU43dDhwSDVrSC1oNEZCU0RxdGdZVDBuR0VHR1VQUnpKcTBLTkhwOVloNEhOZGJWTFNYeEF4YWl4cy1JbUxPbjhMTW1GODNHZ3NpS0xjNUhFdXFnd29BTS0tcWgyMVIyZ3VXQjVIdHRxRzA0a1hlOS02Q01tZnZRWnhFSUFuMVE1OFYtdEd3RFVGdE1EWE1uSGZ1X21uVDc5ZTNOTk5Ka1dfNVctWlNoYzdZUTBJRVd1WjRTdmdCeUIyQWFOX0FpcFpRWmxrQzdlQ1BIcENRVzFXMlE?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T15:29:07+00:00",
-      "publishedTimestamp": 1798558147
-    },
-    {
-      "id": "cfaa2ff209ec",
-      "title": "ভারতীয় দাবায় ইতিহাস! কার্লসেনকে সিংহাসনচ্যুত করে চ্যাম্পিয়ন প্রণব, শুভেচ্ছা মোদির",
-      "summary": "Sangbad Pratidin",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTJjQmREbXgweGhBa2lrUVk0S0hsS0dGWkxwRVFtdGxKbHg3eXNXdElKVFBPTmNmNHhkMzMxX3VRaVRpNmFjRkJxa3g4cU93VUxCOXQ2d2pzZ1l1S0FLVHFuVVlpbGJVeXB2SVVsTDNRTGsyc3llcEFDbkdiejI4TmFwaS1WdG01bzU3NTZ2X1hLUGxVcnRKUVpKWEhtUU00Zm5wUENYWko5Rm9UM1lJY1FtaDJLTldObXVHSXNNRjNkZkHSAcsBQVVfeXFMUDY1eFpIS0gtQ1FPdEs0dE1Kdi1xZGNLQmVjZjVYeEV5X0xwcUdYOG41bmcxWXBVVzRwMXdSa1FmcWZ3MVotSkpDSjk5M0NTZVNSTGl5WG9pUm5YYTdkNFg2RzZ6dTBlendxTmVQSjZocEhhNjFJQVNKbXVfVGpJdmU2TGY1NW80QUhlcUJXbFVEVFd3cW9mUWZ5LTBUYUJfUGcxckNidkxJU3RTNU53eE0wTGJ4aEZrNmNXVDlkdEIxbzNodEZnRGhQdzg?oc=5",
-      "source": "সংবাদ প্রতিদিন",
+      "id": "ef6d59fe1cba",
+      "title": "‘মাঝেমধ্যেই কেঁদে উঠি...’, বর্ষশেষে সুখবর ভাগ, মা হতে চলেছেন মৌবনী সরকার",
+      "summary": "এই সময় থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGRjSXNxS0F3eVBYMEU5cnBPS0RqMVlZcWJjRkZiWDVqa0FPM0hoVVIwc05UUEJoMkt6bHZHWlJJTnFZTUtCbU1GVmkwU2Jpa09RNkhwakJ2OVdZa1I4OS11MXBtNHNLTjROb2ZCbTk0RElrc3ZNeWRfbHI4R1JzdlVyZWtNeGxHM1lxRXRJVWQ5aDZkNjBiVk5HYVNGOTVzWktuRGp6UGoxV3PSAbgBQVVfeXFMUHM2MnFRaVdCYmJZdUE0NUpKYk1XNlR0S05DWWVRbG5TZmRBQ3BOdzlvRS1JbkdOQ1Z3Z0ZYa1Q2eU9lUjgxNEw3Wld2dFdXRUVOR0hhZ1pTcDZlNWdXVTdPejltMEE1MjRZMWdkMGVLdFFremNEQ3pQS2NkTXRUTGhndEthSkk3SVh5Z3QzVDR6RXg3Tmh4cHVTb1VGeEdCM2d2Q3gyMFBHYnVmRVkwY0VjTzVSUlhoSQ?oc=5",
+      "source": "এই সময়",
       "category": "west-bengal",
       "image": "",
-      "publishedAt": "2026-12-29T15:12:18+00:00",
-      "publishedTimestamp": 1798557138
+      "publishedAt": "2026-12-29T15:33:06+00:00",
+      "publishedTimestamp": 1798558386
+    },
+    {
+      "id": "3c8c6f957034",
+      "title": "৮,০০০mAh ব্যাটারি ও ৪৪W চার্জিংসহ vivo Y32 5G ভারতের বাজারে এসেছে",
+      "summary": "news.lavx.hu 30 হাজারেরও কম দাম সঙ্গে অতিরিক্ত ডিসকাউন্ট, ভারতে লঞ্চ হল Vivo Y32 5G ETV Bharat Vivo Y32 5G vs Samsung Galaxy F70 Pro 5G: ভারতীয় দাম সহ ডিসপ্লে, প্রসেসর, ক্যামেরা...",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXl0RVZFdW1pS3Rnb0cyMU5yM2tWSHk3MXc0cHBLSXpSc3p5eWpQV3FsazY2TERGNGxmSXhtN1pYZkhCdVhKdEQ3bXJheDlZNEQ5bXVPTUNUMG1IQVVnZUhHV2RFaW5MLUQyVWxORXNUdURKa2IwZWcyVTI5QXhrNjlvT3diUGJ4TVBXY3lldTI4aU0yUnFkVw?oc=5",
+      "source": "news.lavx.hu",
+      "category": "business-tech",
+      "image": "",
+      "publishedAt": "2026-12-29T15:18:00+00:00",
+      "publishedTimestamp": 1798557480
     },
     {
       "id": "31f55c81a2de",
@@ -322,6 +620,28 @@
       "image": "",
       "publishedAt": "2026-12-29T15:11:54+00:00",
       "publishedTimestamp": 1798557114
+    },
+    {
+      "id": "4088e43819de",
+      "title": "পুলকারে অতিরিক্ত পড়ুয়া বহন! কালীগঞ্জ দুর্ঘটনার পর চার হাজার স্কুলের উপর নজরদারি",
+      "summary": "Sangbad Pratidin কল্যাণী এমস থেকে ছাড়া পেল কালীগঞ্জ পুলকার দুর্ঘটনায় আহতদের মধ্যে তিন শিশু, বাকিরাও বিপন্মুক্ত Anandabazar Patrika নদিয়ার দুর্ঘটনার পর কড়া নজরে স্কুল পুলকার,...",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTRZNDM4enlnY0ZTVURIQUZfRzZTbzk0TUp2cE83WWpqMG1GZHU3TkdqcVZJcXBDb0RRRndJOGtHZ2M4b29KcnhwQTMzek1XVmtRSnU4azlzZWFuamJkZ1ByeDlXaXh1NHpVaXdJQW40OFRqUzk5MG41cWNRQ0RzNDJMZTd2VUFxUkgyelNyWk10VWdDamVvNjM4RGdyN0RRR1FRTUM5QjFDSjVycVNISGlfa2I3Zm_SAb8BQVVfeXFMTW5hamZMQ201YkdlOWxfTHRPUFdCUEFvNUZ1ZHp0a0VrbW4yODN5VjVqajRSRFVXTHNqNnQ4VTJlM1RLWTlGNmE3NjJxcEJLeTZPNG1jTVJqS1BhakFOSFo2VEx5QWlWVzF2MDBUM3FHdU9hRnJuU2tFd0lUYTg1b1VidzFPRGd4Rl9lLVZ1VGdrcE1OekZDcGlkZ2VnUGsyeWlSeUo2MUJWTDRKN1c5d1JmcV9GNmxwaHpwclZJT2s?oc=5",
+      "source": "সংবাদ প্রতিদিন",
+      "category": "india",
+      "image": "",
+      "publishedAt": "2026-12-29T15:05:09+00:00",
+      "publishedTimestamp": 1798556709
+    },
+    {
+      "id": "9e9090776d61",
+      "title": "Realme Layoff : ১৭,০০০ কর্মীর চাকরি যাবে ! ভারতে এই কোম্পানি নিচ্ছে বড় সিদ্ধান্ত",
+      "summary": "এবিপি আনন্দ থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcVdPdzBwYUFRQzAwbTR1ajR1SFYyVFFkbjlSM2dhakcwS21DMll5cklqWktCdlFINmk5ZkpOZTdDYmhoR05iSUtKZlc1eng2XzcwQkxjc2V5R0p6dDE5eTBHQUlLQmdwQjVGY0p0REY0V2JnX0RZdW9RMnl1N3NCeHktd19uVWZrTlV6dE84R01DdFM0UHZ2UHpGTVlMUTjSAaQBQVVfeXFMTUN1dk42MnZ1Y2VWZnJLdklLS0x2VUhhTEI3bHAyOWNETW5WVGsxYTdhVGJGVE9sRzRrMWdkcy0zbEV2cUJXNmFlTDR0Wkh0YmJhbm1MVGU1Uk5kRFdtUV93UFBIUUJVU09MU3ZGRVUyRlVYMVkyRURTOHhoRWlIcFhIWUhycjhFbW1sU3A5bENNMmlUcWRxeGhfcWR0SDlXcEw5OFA?oc=5",
+      "source": "এবিপি আনন্দ",
+      "category": "west-bengal",
+      "image": "",
+      "publishedAt": "2026-12-29T14:37:14+00:00",
+      "publishedTimestamp": 1798555034
     },
     {
       "id": "a8e0208d8e07",
@@ -346,15 +666,15 @@
       "publishedTimestamp": 1798553850
     },
     {
-      "id": "98a4e4c3f477",
-      "title": "পর্দায় ভেঙে গেলেও বাস্তবে অটুট, শাহরুখের ‘কিং’-এর হিরের সেতুতে বসে কফি খেতে পারেন আপনিও",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHVaZEctbWZfdjFmRnpZOHlSR3g0WUhfSUJ1Q0pCS3MtQXpaajIzN0hkNFpiZ2E0VmRKN3ZqM0RIR3ltZC0zcVcxZHJUa1dxZU1CNTVaanZpZzItaVBkOWJYdHkwU1hVaGpjcVlILXQ4VlJ6b3J2TC1tVWFJNm9udEUzdWVGTXh2WF90R2ZCSGhNRUpveWdKNkZPR01sU0F4U1lhdlBwOFFvQ0N6RmhYY1Fn?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "world",
+      "id": "171d9de83396",
+      "title": "ECL: চিনাকুড়ি খনি বিপর্যয়ে উদ্ধার ৩৬টি দেহ, ক্ষতিপূরণের প্রক্রিয়া শুরু ইসিএলের",
+      "summary": "News18 Bengali চিনাকুড়ি খনিগর্ভে পঞ্চম পাম্প নামাচ্ছে উদ্ধারকারী দল! জমা জলই ‘চ্যালেঞ্জ’, বাধা উপেক্ষা করে মাটির নীচে জারি লড়াই Anandabazar Patrika নাটক করছে ইসিএল! বিপর্যয়ের...",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRW1OTFdVSFFyODRpYm9kRDItbG5UdjZtRW1QZlc3MDJPQlJFR1puSmJMQjVwZ0EzVDJiVWswT1RGSlF4UGNrOFJKSTFLV3BzRXdUMWkwU21JUjgwY2MyLWJXMENzUTdQUGk2anJYTVFheU1HT3FMdnQyTzBScElWLV9PSFZsd25HMTNqczNST3ZWT3NMM3NJVzktUUkxT2F2cFdMLU5uemVLalUwRmJfbU9aclg5OHFCNGtBTEowMS16aERWcWxFZUNZRQ?oc=5",
+      "source": "News18 Bengali",
+      "category": "india",
       "image": "",
-      "publishedAt": "2026-12-29T13:56:41+00:00",
-      "publishedTimestamp": 1798552601
+      "publishedAt": "2026-12-29T14:03:00+00:00",
+      "publishedTimestamp": 1798552980
     },
     {
       "id": "9eebb75fbccf",
@@ -368,26 +688,26 @@
       "publishedTimestamp": 1798552177
     },
     {
-      "id": "b30c48b4f885",
-      "title": "‘মেনে নেওয়া সহজ নয়’, বক্সঅফিসে ব্যর্থ ‘মাতৃভুমি’! দায় নিলেন পরিচালক, কাজ থেকে বিরতি নিচ্ছেন অপূর্ব?",
+      "id": "cfaa2ff209ec",
+      "title": "ভারতীয় দাবায় ইতিহাস! কার্লসেনকে সিংহাসনচ্যুত করে চ্যাম্পিয়ন প্রণব, শুভেচ্ছা মোদির",
+      "summary": "Sangbad Pratidin",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTJjQmREbXgweGhBa2lrUVk0S0hsS0dGWkxwRVFtdGxKbHg3eXNXdElKVFBPTmNmNHhkMzMxX3VRaVRpNmFjRkJxa3g4cU93VUxCOXQ2d2pzZ1l1S0FLVHFuVVlpbGJVeXB2SVVsTDNRTGsyc3llcEFDbkdiejI4TmFwaS1WdG01bzU3NTZ2X1hLUGxVcnRKUVpKWEhtUU00Zm5wUENYWko5Rm9UM1lJY1FtaDJLTldObXVHSXNNRjNkZkHSAcsBQVVfeXFMUDY1eFpIS0gtQ1FPdEs0dE1Kdi1xZGNLQmVjZjVYeEV5X0xwcUdYOG41bmcxWXBVVzRwMXdSa1FmcWZ3MVotSkpDSjk5M0NTZVNSTGl5WG9pUm5YYTdkNFg2RzZ6dTBlendxTmVQSjZocEhhNjFJQVNKbXVfVGpJdmU2TGY1NW80QUhlcUJXbFVEVFd3cW9mUWZ5LTBUYUJfUGcxckNidkxJU3RTNU53eE0wTGJ4aEZrNmNXVDlkdEIxbzNodEZnRGhQdzg?oc=5",
+      "source": "সংবাদ প্রতিদিন",
+      "category": "west-bengal",
+      "image": "",
+      "publishedAt": "2026-12-29T13:39:17+00:00",
+      "publishedTimestamp": 1798551557
+    },
+    {
+      "id": "b600bcfdb7ee",
+      "title": "নববর্ষে বন্ধ ‘সীমাহীন’ ৫জি, রিচার্জ খরচ বাড়বে ২০ শতাংশ! গ্রাহকের খরচ বাড়ানোর পথে জিয়ো-এয়ারটেল?",
       "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcUNUUWtELVpZa0VNMkFFN2JaQ2xMRjY2Q0RiMlVrUmlFbjduUXhpTThEa283MzZQUThUVnI4WG1RMFhHWFZicWFnR24wVEZDU29uU2lHWkFjcjF0ZV8zaUxyWXNmVXY0WVBzd1BtNGlQM3NzSkZnR0lXY2dxbWtCSmlXZTQ2ang4X21LeWd2SF96Z3ozekVLdDV2c2JoZl9xNlNJWnk5dDJVcXVXNTVySmI2dUNwUmhUbjJCX1dCbzdia2VJbWxJcEp0TEtFUkkxSlZyN3R0bWY1NmZGbTFhUlV1b3liQdIB6wFBVV95cUxQRXdTemZwOFY1RnBCQnc1LWVVbk1iZXJIcjVjY3Bvc2ZlX0xBUjFGNDJKcGhPYkZMdDg4S0s1N3RXMlFlel9IQ1FuSjBVbW5VUHBOYU1jOGRhUUdyRXkxaGdNR0pLaE0wcDVGcFFuc2FWNmFJSWswSWVHeXlmNmhjcVFvNFRNTHgybGdQcGFqU0hPdVMzYXV4eVdsZDFKdlNSaVg3azRESTNFYjhsYV9rR1ViU1p4enluNVR3eGFobUpaUFZ3bHp2WDlZUWdGVFhZYUxhdVd4V0U1ODZCbHJIb0JLVldPOGp0SWhj?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzRWZzZXQnd1VGw5MTRwNHBDNlJuRW41TmFVZDBNNVlFME9Bb0E1TkdoTElYbTVNd2REbjBHeGxsS2FBWkROYVFNRkJ0ZG1hNDIyWGl6Y1lZSDVYU3JlZzRXZ0FyTTR0ZGpNU1k3RjJCejR2WGE1V3FSc0ZGX1FnN3VubnVjbU4xR0o5X2hhRy1rYmxXZmxzLUg0WGE1eFROT3VMb1NIUHUyLVphRXRPc2szM3duWXpwUHhabFhiLXltcGZIMWZV0gHMAUFVX3lxTE9ZUlhEeVpvUHhZeTZ6ampiR1lrWGJ2ZndjTjBwM2lHYVQzSUg0cE11QTJncDktLUFTTHFYYk5RWVBBRzJNdGUyQnVmQkE5QUZ6NWdRMlhYMktUV2JQYjZaZ2JQR3N6dXlPa0gtTkhGLTVka1NXblRvRnhrbGVOTndYSENTcnVjVnhNRFdlMTZnNk5ya25LSFdCcmxvdlpuZktyUFVTZUl6TzVmN0p3MmsyTHBrUGlaTzNuc3o1bXUwRE12UHdKMGJ4VTgzTA?oc=5",
       "source": "আনন্দবাজার",
       "category": "entertainment",
       "image": "",
-      "publishedAt": "2026-12-29T13:20:23+00:00",
-      "publishedTimestamp": 1798550423
-    },
-    {
-      "id": "562117f54d81",
-      "title": "মা দুর্গার পর এ বার বোরখা-দৃশ্য, ফের আইনি জটে শাহরুখ ও সিদ্ধার্থের ‘কিং’",
-      "summary": "Aaro Ananda ‘আমার গান ব্যবহার করে মা দুর্গার অপমান! দেখব, কে কত বড় খান’! ‘কিং’-বিতর্কে ঘৃতাহুতি অভিজিতের Anandabazar Patrika দুর্গাপুজোর অংশ বাদ পড়তেই বোরখা বিতর্কে ‘কিং’! দৃশ...",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZW5CMzBoV0Zlb0QxQkF0OTF1TmFmX0ZTSHZ6bXdyYWdPcGMtN0hpcHZjU2paM1AxR0g5dkZjQXJZNzRGX1ZTTk1obDdXWnpOLWsyeVh0ZjJlZDJjbVpDVUtXMzFiV1NwajJjbHZUVHBfOW5tNjNqaDRWOGt3djl1enJ2a2hoTkU0SDBVN0pyLWdrU08xUDBIVXNiSmoySmdIZkwzNkpPWFVvNE91YlROem5JMUxVUVd5MkVXeQ?oc=5",
-      "source": "Aaro Ananda",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T13:13:00+00:00",
-      "publishedTimestamp": 1798549980
+      "publishedAt": "2026-12-29T13:33:40+00:00",
+      "publishedTimestamp": 1798551220
     },
     {
       "id": "21d031948c64",
@@ -401,345 +721,26 @@
       "publishedTimestamp": 1798549400
     },
     {
-      "id": "6a52897ebed9",
+      "id": "40a153cf04ea",
       "title": "ভারতের সর্বকালের সেরা একাদশ থেকে বাদ রোহিত-বিরাট, জায়গা হলো বৈভব, শামির",
-      "summary": "India Hood Bangla থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
+      "summary": "India Hood থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNE5laENVYWZZY1FieGdFMkJSX0ZrZ1pYb3FkLVJsNUduaFhkekNTODVRdW5lYWcwX05MYmc3MUpCSUQ2WWdJdjFkY1kyZFF0czdQTkNoODJBbHZqODZOWEVPNmRfNDJlQ2hRUUFsamJpWms1OXJ2d1ZJQ2ctQkx5cWp5d1cyODJlUkJLSkd2S2JfUFZWMzBDQ1pWaEJLdXgzZnJvNkdRemQ5UGtEOWxJRElPaXdEZw?oc=5",
-      "source": "India Hood Bangla",
+      "source": "India Hood",
       "category": "sports",
       "image": "",
       "publishedAt": "2026-12-29T12:59:26+00:00",
       "publishedTimestamp": 1798549166
     },
     {
-      "id": "8d5e225cb2b9",
-      "title": "ফ্যাসিস্ট চক্রকে রুখে দেওয়ায় জনগণকে প্রধানমন্ত্রীর অভিনন্দন",
-      "summary": "বাণিজ্য প্রতিদিন ‘বাংলাদেশবাসী ঐক্যবদ্ধ ভাবে ফ্যাসিবাদী চক্রের ষড়যন্ত্র রুখে দিয়েছে’! হাসিনাকে আটকানোর পর প্রথম প্রতিক্রিয়া তারেকের Anandabazar Patrika দেশের বীর জনগণকে অভিনন্দ...",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQYlZGb0syTHRmZFVCUkF5Skg2eGtvdk1Pa0htbDJReTNYeGdNLUlWRUVsZDRPTEtXcm1MMUEwTzA0Y0QwSEhsOXZ5TFd2TWJ5SkxkR2lsRzREOGc1Yms0dUFtYVF6cTJheTNyUUZSN29BYTVhQnd1M1NzSDk5NDh3dTZHb3FkWTJLWUpCa0o4Z2Z3SmF2Y0hrX1RuaFMydnZnVDBQdUZIdlZFRHk5clBXU0RTT0wtOXRZenVveDdVU08tSGdDSG9Xa21SXzlwT3BaTS1hY1YwOVJxN1JrdDVYcWxyRjlPTkh4cC12aTBMY2I4UXB4WXFXUWo5T1BLZ0Y1VHduUzdvMG1CVl9ZVTBkUkZpYW9zYW9vc3lrWVN0U3BpeW9XM284VnNVXzRSeTBuN2ZPTEF2NEYycW1KQ2pScVlwZThMY1g1Z3YyMUVNUC1teTNheld3RUxmeFBYMWZS?oc=5",
-      "source": "বাণিজ্য প্রতিদিন",
-      "category": "world",
-      "image": "",
-      "publishedAt": "2026-12-29T12:53:02+00:00",
-      "publishedTimestamp": 1798548782
-    },
-    {
-      "id": "ffad159316b1",
-      "title": "লাদাখ ও কাশ্মীরে তুষার এবং পাথর ধসে মৃত ২২! সোনমার্গ ঢেকেছে ১৫ ফুট পুরু বরফে, হিমাচলে বন্ধ ২০০ রাস্তা",
-      "summary": "Anandabazar Patrika বরফের পাহাড় ভেঙে বিপর্যয় কাশ্মীরে! তুষারধসে প্রাণ গেল ৪ সেনা জওয়ানের TheWall কাশ্মীরে ৩ ফুট বরফের মধ্যে পায়ে হেঁটেই ছাদনাতলা পৌঁছল বর-কনে...! তুষারপাতেও চল...",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeE1qcXVwanJHeTdGbk51anFEYUZTTkdVU01wa2xzekhBeGdQQWM0Wnp2bGY1VUNHbmcwOGplYnRmN24yTUxERXF4R0pRb1pxalFxZXlBMGlnV0luUE5EMlpTbnl3UlJiRm0ybHd1YS1kZjFVZHhMUmt5dUo5eWNfTjhabTc2U0h4eEQ2dEJLQ1RTREJLQ2FaX3ZNbVJLN3cyNUJYRkprSE4xZGt6eWtIV0FsalFLUWhRREhkZDI1aUFOeE1ySWpnStIBzgFBVV95cUxPd3FEeWNZWHRqcHIzVElKTjl1a2d4NEl1ZUtrS2tMb1hFTUEtN0FjVVJNSXE0Q0RITG54Z3NqbzJMTUt4cVFkUFBwVG9Lenl1NWlYSDFUTWpyYTB4Q0poS2U0cmw4b0NHekJXNEpLU01naUk1MzlhN2YtMWF5bC03d3ZySmJLVEZYTkhKalg0M2x4YTVOTFYzY3Q0LXRpalpQSkloUi1hdmpxWVNraWxva191ODZ2cFozM0RlOFZld1VFQVp2YjF4TVA0Q2VWQQ?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "india",
-      "image": "",
-      "publishedAt": "2026-12-29T12:47:08+00:00",
-      "publishedTimestamp": 1798548428
-    },
-    {
       "id": "c7b3d9a572c0",
       "title": "Vijay Hazare Trophy: জাতীয় দল থেকে ফিরেই ব্যাটে, বলে অনবদ্য শাহবাজ, রেকর্ড রান করে জয়ের পরেও",
-      "summary": "ABP Ananda রেকর্ড রান তুলেও ছিটকে গেল বাংলা Anandabazar Patrika Bengal vs Assam: বিজয় হাজারে ট্রফির নক আউটের দরজা খুলবে? কোন অঙ্কে কোয়ার্টার ফাইনালে যাবেন ABP Ananda Shahbaz Ahm...",
+      "summary": "এবিপি আনন্দ থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQnBDWWluTXM3WmxJckk2MTBBNVJKSVdiZUM1a2JDYVBfYnZkTmZ3MXdySTd4emk3ZEZuTlNWc0dGYi00R2xPS2ItWm1QMjJta2lycEZVQk9kNmlDTHVVUFhtTENBUC11dDBGMzFHc0psSlpDWDZud1NZNFh1cDFldU1DYjNSZVQtQndxMEhYSjVDcV9tNkN0NF9Fd1VnVmU2TEN6R0hZYjd3cnJTT1VtQ21VeFdFYUNPdU44ZW5ncG4zcjdkVVRpeW1RblpNUlgwNzQwbmY2RDY1TEh3ZjJ4bkthaHYyQjdrMmJKMdIB8gFBVV95cUxOcWJfdktkYUJ0TUFsb1h5cmxKMElQWEt3Q192M0hrSm1lVXItcDA0RFJuRVRjb3JRSU1MV2JVNFBSTG83aUFoNUE1dS1ITzBsbWlkZE5CanZtWHBhbkRsRC03Zl9Pcl9MclpiZGtRSFVRU3FGTVFHYzR6WkJzb2RjVlItblpweFliQ2Z0U1poaGJvR2NkRWNCbEgxRVNIWmc2UTF3cHBkWTl0QzB5Tzc3cU16VjJDc2NYMWJNME9zYzJrbnkxNHRBeEUyWEVLejhzQUxaWTl4QlJnb1FERFl0U1piMWg3ekJyUlBCRWc1b1JWZw?oc=5",
       "source": "এবিপি আনন্দ",
-      "category": "sports",
+      "category": "west-bengal",
       "image": "",
       "publishedAt": "2026-12-29T12:41:29+00:00",
       "publishedTimestamp": 1798548089
-    },
-    {
-      "id": "c8b31f52c18e",
-      "title": "Mashrafe Mortaza:অশান্ত বাংলাদেশে মৃতের সংখ্য়া লাফিয়ে বেড়ে ২০, গ্রেফতারির পর প্রাক্তন",
-      "summary": "ABP Ananda বাংলাদেশ ক্রিকেট দলের প্রাক্তন অধিনায়ক মাশরাফির ছ’দিনের পুলিশি হেফাজত! লীগের প্রাক্তন সাংসদ গ্রেফতার হন নাশকতা মামলায় Anandabazar Patrika মাশরাফি বিন মুর্তজা ও তাঁর ব...",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVXBycldzS1dPMi0wZTZXN0FmN0tuV1JYQ0ZvQ01qTWU1VUpyZFNIUVNOT0x4OHVLYmNmZ1Zpa2s3eXJYb3MyeG51S3ZJNndPdVJLZjVDbHU2RkxGb1ctbjU1WUpWanJIWmUtNmFZSDVlMHdDS2VFQ2RpenBON19sTHB0em9vTTl4b3ZKSEpNejhqbnNzMzg1NkNfWWdjbjdSUzlGeG5nOHEteFNjU2NvSXdZMXlPMlF6b09nRzFjNkZ1NW44dE0yVG5yQ0Zna3JFVnplNzZlNG9RaHkwSFBDSmRVU19odGtoYkhTZm01S085QzdMSk85UWVGaklqVlNPNjg0a3RqcUprQdIBjwJBVV95cUxNbmFmQTdyeWFyMGpRSVRzaHJYNUJkYVN1Z29OYk00c3RnVEhobktMb2hCUkpPXzAxT1hSR1NSMlotSlgtVHlOWmpCcUxVOGJMdl9VNEs4WUtkU2VqTWxUV3Q1ZkI2ZEhWSVFleEQ1SkN5RklnWmx3eFFocEx0MG5EcjgxMkxEVDdYYUNPU09IbW9VVzBUbEU4Q2FTdVpnUXBvb2d5cmRIRElfUE8zb1NCM1RpWUJIWUdSR0ZxbkVBLXo0emg2dG5BZ0VteVZ3OU14bDB2RzhrZTlBSVBnX2F2NzA5OXFwcmp4VVg5dXVVbTJ5SlY0cVM4d29Cc0dfTEItei1tWUdsUGZ0TE9fUjhn?oc=5",
-      "source": "এবিপি আনন্দ",
-      "category": "world",
-      "image": "",
-      "publishedAt": "2026-12-29T12:09:38+00:00",
-      "publishedTimestamp": 1798546178
-    },
-    {
-      "id": "5d4f5ebfe83d",
-      "title": "সীমান্তে পৌঁছেও দেশে ফেরা হল না, এর পর কী পদক্ষেপ নেবেন হাসিনা",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3N0ZWNseFp4UWl5eE4tY1Boc1RXSkkzZmZpLXpwaW96R3o4VFA0cmVQT2Utb084NkhwUW1UdENJQ05TUFNxLW9LbFpjX251WnBOQWFQZGdlVlpwYTkzN3ZzdVVKeGxwbkpsSExWNmI4RFgxSTRSeGZLSHg3MkFPWTdURnBBbWdvbnpXTFlGUElHeVVTaTJQRUNEMGowZm1Eb0tXc1lROWRZVVhOSnZHX2t5aUVmbDJubGhKREdCT0Q?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T11:49:00+00:00",
-      "publishedTimestamp": 1798544940
-    },
-    {
-      "id": "8ac4b3818000",
-      "title": "Sanjay Mishra: ৬৩ বছর বয়সে পঞ্চামৃত দিয়ে স্নান করে নিজের শুদ্ধিকরণ করলেন অভিনেতা সঞ্জয় মিশ্র",
-      "summary": "TV9 Bangla পর্দায় সাইবাবা হতে চলেছেন সঞ্জয়, শুটিং শুরুর আগে কেন পঞ্চামৃতে শুদ্ধিকরণ করেন অভিনেতা? Anandabazar Patrika ৬৩ বছর বয়সে নিজের শুদ্ধিকরণ করালেন সঞ্জয় মিশ্র! পাঁচ পুরো...",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPai1jY253OC1UZUlPOFRLeG1hUi1QNjZpNU9IMUk1VVlWSE5BTUYwaEZsYm1HOXRUMXBXYVJQNmd4S1VLRFliY3dkejBqTHd4ZVEtOXZUUTVjQTY5VTh5V2huRHRTWEZVZ1AyM3M2NVFza1ltYktWdm9aYW04TWs5Q3FFUUJvdmhhcDZsRWFDOXJHY0g1TTRJMTZqRjEweFJCUEhYdnJlaUtpVkxWSzBJUkZneVJON09Gd0tj0gHAAUFVX3lxTE5JOXRzMmpCeUp6aUVNR1hManY0T1BHTkFPZjc5THMxd1JTV01pWG5ZY1NwZXB1OEF1ejdxcFA5Ump3aTd6QUNiUW5JeURmNDRpMWo5dGIzRTJKQWtwMlFBVTlrYjRHcUN0Y19XX1FmM1lpQVd0dkxpTVkwZXl5Y3FiaUtndWRrVndfcTAyenA5c1Bac2ZNN3l4TWJTajU5M09VaWRUSGZwX0xIb1BDem81eWZQR0p6YmJMZmlJVmtvZQ?oc=5",
-      "source": "TV9 বাংলা",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T11:38:11+00:00",
-      "publishedTimestamp": 1798544291
-    },
-    {
-      "id": "a8cb969a834d",
-      "title": "লাঠি বাগিয়ে বিশ্রামরত সিংহ দম্পতির দিকে তেড়ে গেলেন তরুণ! গা-ঝাড়া দিয়ে উঠল সিংহ, তার পর..",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU21YQ1p6OHNTektJb1hyUmRpRzJiWUNvZThCTUJDWGJJbnAtUnFqTWh1V3BnQ1ZNZWNlWVpXaE5hZFBLT0VyRmF6SWQ1cGpseUUwRy1kT2hjOUxaYjdUWE1MdHBUcDQtaFJjQzhhWDhWaTliRW5kcFNsdmU2VDFjNHFiQWprSkMwdFBNaEZ1aWVBLUMtQVZyS3lscW52UGhYMWVmcFFYRVNhampqbkpFNDl6MGVBVG1GUmpjd9IBwgFBVV95cUxPWTVwUkFfYmpzbThOS1AyTWwwUUtUOVdkTDFmT0NIdUFfZG1ZcUhsem9Ob1lFdTUtMllOZl94OEkyYW5Ia0FlX2FvQ251QnFxY1NKT3RUTmFCSjRwQ1I0YUhzWUk2dHF1b1JzaVdwUDRtOUhNQVJaZF9adHhqNUpoM3lLWVdDNUpuSWtkdkZOTkItZTl6NlA5OTRqSnNMaWU1dTZGNllVN1A0c2Y1R3MyUzVQRGFwVUg3emUybzFMVXN1dw?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T11:33:04+00:00",
-      "publishedTimestamp": 1798543984
-    },
-    {
-      "id": "86d5f84460c4",
-      "title": "ক্রিকেট মাঠের নায়ক থেকে আসামি, সন্ত্রাসী কার্যকলাপে এবার জেলের ঘানি টানবেন মাশরাফি",
-      "summary": "Sangbad Pratidin",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQXpTWF9qNC0zNnB0VWptaW5qVTk1MXdtZG12RE9ISmNNTWtIbEtiLXplcW4wLTA3SmFXRlNBcEdKb2s1TmQ5YXQ0anc4OFU4OHNmSFQ2YV9QR2QtUzFtM05uQUluYURYeHdSY013NWcxdUNkWmJaQzQ5WVBuUGVQUUlEMms5Y0h4ZVZ5ZjNGLV9lU1NpcVQyTU42SXJKcTU3R1BMTEtNYVRSazY1WC1paGU4ZU5hUTTSAdsBQVVfeXFMTUN1R0xfMllDQlg3OHpYYXI2Y1haNVZDZ0NlVks5LVZfVnUwdldMdUNHM1VHeVF6akRtNFg2QUhqMVFCZ3VNVlNKT3BpRHJkdkZTMGVuMkxHRTJWMDhFQUpDWkl5MEZUWkRnQVZnUlhWTmZBdk5JVjRXbmhSTU92LWlMSnBsODAxM19zYUVXRFR1WDNfa1FZZ1BJRGlBYTFYTl9lN1ZCQlV6N1Z1SENacDN0RHVhNUk4ajhiRjRTTEJKcm5Mck5IZG8yRkhYZnFvSFdnSVpUNzF4NnZj?oc=5",
-      "source": "সংবাদ প্রতিদিন",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T11:31:11+00:00",
-      "publishedTimestamp": 1798543871
-    },
-    {
-      "id": "47761ad7adb6",
-      "title": "কলকাতায় তরুণীকে মাদক জাতীয় পদার্থ পান করিয়ে ধর্ষণের অভিযোগ, গ্রেফতার ২৪ বছরের যুবক",
-      "summary": "News18 Bengali থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVnluQmNjRkZEMlJlLTRhSjJwc09rMTY4S1FMTXZLS0RzdExvZjRHQ0VBaG50REx2RHI4WG9XQy1UejVmc3dQbVR6MEtVbGx3TXBPSjByM0JSZnc0ZEpENnhWMi1HOExpTm1zZFV2UkdXWUQwUDZfUHl6OHhucjB3MUo5XzNpRzdCOTNFRG4xa2JuV0N4X0hPVkx1aWFiMUZvVHNFTS1RdTE0SFJxM2todW5ITG5uLUt4Tnk1YjA3S3NVWkY2SGtOTkl4dmtVNXJEUzlIODNMQlNvaXA1N2VYTEFQMnVrWFdfNkFicmFKOXZNdnVESjhyNUNPMWY?oc=5",
-      "source": "News18 Bengali",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T11:27:00+00:00",
-      "publishedTimestamp": 1798543620
-    },
-    {
-      "id": "a56e8ab91ec6",
-      "title": "আজকের দিন মীন রাশি- ৩০ ডিসেম্বর, ২০২৬",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDBkS1k0RE5lTnJ5UDlxQ3pkT3p2dGpuMUpSdUR2bkVvWExTNUROcEh5UUhlOWp0ZXJDSUZPdTRrU19UbVI0bEpGVk9GOHZzOTFlU3hBZmppWnFyc1lYNjE5OGFNWEFncXl5eFNWTVlLU1JfMHBNZjVQMnphWDFzN2RsM0Z5Zy1id3B6VlFJaGREOTRCcFBzYXJDeDlBOGtXSWlvd01vX240b3V2cXfSAbMBQVVfeXFMTjZfZng2VDFQdVZ1YzQxQUZ5Q282SXRZUnJDMWc0N0l0VHU5dFBUcjgzeVdURXhmWEo3MXdjN2FDUHhVbnMwRkh0UHdRck5aUVZHd0tid05rZFU3dlZIajhJc015WnFYdXBPVUZRSTA2N0toOEs5T29mQVg1ajNZLUNvYWFWeTdGUk92RUkzQzBwSjRBTmNhbVBtTk1fV3oyZU9qcjYxd1RmbHN4OERIMHBGWVU?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T11:17:22+00:00",
-      "publishedTimestamp": 1798543042
-    },
-    {
-      "id": "46cb2140cc67",
-      "title": "অল্প বয়সেই সিঁড়ি ভাঙতে কষ্ট হচ্ছে? হতে পারে সারকোপেনিয়ার লক্ষণ, কী ভাবে সতর্ক হবেন",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcTBaT3lLUk9tU2V2a3MyRVRCRTBIVWF4YnVKdFJvLWlxNW4yckw4UlpTTTdyTFBFaFlLVkpRTFBEakdyTzdJclowMmRTYmlkeTlEZXJDNGRkVElOYm41Z1daYldGR0xLaldxZ2JZQTAwQ1FsRVVxaU5MbmRiZXFGZENxVDg1S0JJel9PWHhtTVZPOTRJd2taSmFoNTg1XzQ4ZUo5bGh5WjNnSWd1SWlwaHdLd2tVZEZ4TkZXWVgyQTJ3cW5XM0FnRHVUQ3lsNnNGRzhnX2dR0gHbAUFVX3lxTE9lOXJncUJJMExWTFN6Z3d3c0hTUVVyMnpZeDBMbEZFTzlnRXhpbWtQallObURsWUE2ak14eTFRRFlkQ1cteWVnVGs1MVhoMFhyd2I2Z2dKdlotNWtaSnNXRUVLWDhialpVM1laRFJfYVF1VmNsRGFKZHNnSzJIWHo4VGMyYnVQNl9nUW1lVDI1UnI1QnpSYVhsUFItLXN1T1Fxb3B3TkFrRElaQ2lCaUtxaV83Qk41TlNscWZwM1QyWE5VMm4zVjFIQWwxVVBFWEpNNnh2SG0tNUJjbw?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "world",
-      "image": "",
-      "publishedAt": "2026-12-29T10:56:03+00:00",
-      "publishedTimestamp": 1798541763
-    },
-    {
-      "id": "980b0294766b",
-      "title": "সাইয়ারা অভিনেতা অহন পাণ্ডের দাদা কে? মাত্র ৩৭ বছরেই হঠাৎ মৃত্যু, চিনুন রণিত কানুগাকে",
-      "summary": "News18 Bengali থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNM21BbDZ3NzFjUUJqeGwxd3A1eWxFVmlmb2pVcHA3SkVFR0ZJLTVUUkhlZ0x5cmJ1dGxKWHhUWEE2VU9CV09oOWJDM3dYN1YyVktkYjB1djJqTVlOMHJIaXljZ0JnWFgxdUQtX25tVkxFcXhHcHU5VlVEN0h4dW5COFVzSVZyOXVNZDhQMHhCdkVFbVhWbFlvbXdDVVdFNEtpQ0g2UkhtUzBUc0hiaXU4S3gzVjBKNTVVTHRicUhuZVdZVGRVcUgyS3B2U2JNMHQyQnJxS0ZOLWZCLUM1Z0hrMU1FMU1Xazd3T0hFSFZKcllYaHRkUW14V2ZoQW83UQ?oc=5",
-      "source": "News18 Bengali",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T10:37:00+00:00",
-      "publishedTimestamp": 1798540620
-    },
-    {
-      "id": "b0458f26f2e8",
-      "title": "বিশ্বজুড়ে বাড়ছে করোনার নয়া প্রজাতির দাপট, সতর্কতা ভারতকেও",
-      "summary": "Sangbad Pratidin Covid-19 New Variant : বর্ষবরণের আগে নতুন আতঙ্ক ? সতর্কবার্তা ভারতে ABP Ananda একসপ্তাহে ফুসফুসের সংক্রমণ ১১ লক্ষ ছাড়াল রাশিয়ায়, বন্ধ ৫৬৪ স্কুল! এ কোন মহামারি?...",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXhxUGVxTlZzNkNjZm9JbTlQNUxrX0VteHNHSE1yV2ZQM0xPQnd1NW0xY1lldXk3OW5IWXpEZXRJWWQyeUJVYXpiMVQ4bGJSOGpfWTcyQVJEM0gyR2hnSkprVFR1c3YxbVhza0piOHlSazZsYTY2aXZuYi1OZnRFNjJkb2VEUkpiUzZ4UWc3TFJSVkZ2R2JzTGQ2U0FNYXdFNXUtSkVBUXJVdGl3S2c?oc=5",
-      "source": "সংবাদ প্রতিদিন",
-      "category": "world",
-      "image": "",
-      "publishedAt": "2026-12-29T10:28:37+00:00",
-      "publishedTimestamp": 1798540117
-    },
-    {
-      "id": "cb3e02bbebd4",
-      "title": "Vijay Hazare Trophy: বিজয় হাজারেতে আবারও শতরান হাঁকালেন যশস্বী ও অভিষেক পোড়েল, ঐতিহাসিক",
-      "summary": "এবিপি আনন্দ থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdkNOUXFBeV9KVmRiX2pmQ3E4T3d3MzJtVkN6QWlWSnlkeXJfa2dGdkJXeVdzbjZ4LXRvb0lRc2pZdnZQcno2bmZlMlJLQmphclphem16SXBQMll4d3hxTzh4eWMzWnVldDZ2dEFaTW5xX2JSeU0tcld0M0hKb0F2WHZFemFHMVk2UkNhZVNkQjJCZkplQ01fbE1GeHhSZ0RGdDcxR01RN1hXTDl2blNib05MSUUzT01QUFNrSlJ3XzY0ckc5VHk4MkU2RXpXYjTSAdQBQVVfeXFMTUxrQ0NEdTRGTGRyS0hiV2RkZkFnZTZaaTF0N3BCckMyY1FaalV6NFJGdGZxbFRfSV9ScWQwVkN6ekRTOU9rOWJzQ2FvOEZtdjc1Wkc5ZGtWYzBXMTBkVmNfVkQwdUM2WVY1V2FDQ09DWVlDbkRuYU9YN2NrSlRycVZaeGQxRXYzTHYwbWpyS1pRU1FLbm1pdFhwZ2hTTmllcVpjUXIxbnVWVG56eWJNRzllUXM2dTlKQlFwZU5vX3haZ2xpYlhyRjhqZUpaSWdVSGhYWms?oc=5",
-      "source": "এবিপি আনন্দ",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T10:14:56+00:00",
-      "publishedTimestamp": 1798539296
-    },
-    {
-      "id": "45b2af0e7ff3",
-      "title": "'বাংলা আবার জেগে উঠেছে, গীতা আমাদের জাগরণ ঘটাচ্ছে...', গীতাপাঠের মঞ্চ থেকে বার্তা মোহন ভাগবতের, রাজ্যবাসীকে মনে করালেন পাণ্ডব-কৌরবের যুদ্ধ",
-      "summary": "News18 Bengali থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUzF0VjVLOC1kOHp4aGNLUlo2djh4a0RmT3QzaVpVRzlFSjZqbHo3VkcwUU40d0J3TlBfSHMybnAtT2k4b0pjVy1ZU0FBTTZWVmR4ak1TZlFPcXJxUVpQNEZPVFJoZE5sUXVlSEhVQ2hVX09tVzFXQU0yQVFnTGUxNnpfMndmeFBnWjVtZ0M0dk1reGZMOWhUVGZEVmJiU244bXBJOGtHZjJBdVBkakQ1aTIyV09leUlHZU5iMngzMUg2UGpicTI5WEI3emVBMlVDeFhSelJLX0RaRW9DNU1hMDNXa05zZ25wV1l6aFllMGtuUU03NGs1SUZHNEZ4YkNkUmtXWjFiUlY0enY5STQ0Nk82cWZkaW5rb1VTMURxTQ?oc=5",
-      "source": "News18 Bengali",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T09:46:00+00:00",
-      "publishedTimestamp": 1798537560
-    },
-    {
-      "id": "a91ed96789cd",
-      "title": "৩০০০ মিটারে সোনা জিতেই দে দৌড়! বেড়া টপকে পালিয়ে গেলেন প্রতিযোগী, এক জনের ভয়ে ফিরলেনই না আর",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPYUVBdjZBblhwOG1qTkNxYmZoM05hc280ZUR1Nm1BUkk4aUsweU5Sc1pGajBpbG1pRnFOWkxfSDM2MVFORWVvVnFaT0l3Y1lJLThLREdIVnhDajBfcEF2Z1hPdHZrN2YyR2ttNzBBcWg4WGlrbDZxRmh1eXFmRm11Y00wc0E0NVppeS1NVHBaWlNMd0pHNGYtMTRMalVqVlcwck1Oc29JWDNieElVbldOdlk4aDRPT1ZLUTdNdGtfUVgyLTRYWHR1VXJFY0RIejNaSW5xZkZnd1c4NDdwU3E4aUhZQnB6T1pYemU2N2Nqb2ZYamdWcEFyOVJTR1dPQnluMzJROWFTTDMyLTliSEE5c2QwRdIBmAJBVV95cUxQTmItRS1QVkhfVGhIeF9UOHJQQjV6bmc3ZE05bTBmTzZpLUZZVFREb3lZQmp0akNtd2ttdGVaUDFKcV9sUVpuRkhrQ2hLb00xbzFPZVhvTDc1NGl0SmRvY1JZMjY3X29mUWNwWEhEc1ZQbTAtbVAyYWJZdVE5ZU1QUUdOVmlSWFNoRURtMDNSRHI5US02NU8xQXpRSHN3OV9vYTdfQmNzeUhUeVlHbjdpX3YyY0hIMWxOcnI3MzZVOTVmak94V2p1VHBtODRuUktLU0kyeVF5Y2JJZkRYZ1h6WDRHMWcyV0V0T1pCZzlGcWpudmtOT3FqWjhNcG02T1B2UDlxQlMwRTNFeXYwN2ZZeF92RWxfTnRQ?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "sports",
-      "image": "",
-      "publishedAt": "2026-12-29T09:40:09+00:00",
-      "publishedTimestamp": 1798537209
-    },
-    {
-      "id": "def9709edf3f",
-      "title": "Suvendhu Gita Path: 'পশ্চিমবঙ্গে থাকতে গেলে বন্দেমাতরম গাইতে হবে,' গীতাপাঠের মঞ্চে বার্তা শুভেন্দুর",
-      "summary": "AajTak Bangla থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmZaME9aVFgzRWYxZHhXYUgwMFlZTlQyb0xyc1NaZXF6dHNmeGRjdkRxNTR6U3lRMnVUWUVrckx6UDRvbTVfNG9wWktSR3g3SFV4Z0d2bENVZFBXVjFXMjJ5UUJ2dnhOaE9iSF9kRTlnUHduYnNCQ1FlenN6RUJ6THdfRzJQZXktZTBmV0ZyQmo5VmkyeFFMVFRzOHh2Um9GMi1TU1ZxUTBNeGxIN1BsNlZjRUxFenBtV3A40gHAAUFVX3lxTFByTGMxLUtzNTJ4MUk3clJhalV5Y1dXMWljSUNoZUdWd3dkRzhJN2M3UnhqUDhmLWVmUUpRSGRndV9aLVpOaGdBa2MzOWlacUNMYkE4cDdtQXY2WFRScW1OYm9KUF80NHE2U0tLQkZqR3dSa0pHVDNUMFN2MGU0Vk9qT2VzcWMyOHVDQkN4TlQwbnlhRWxiYkttNjNnQ085dVZDNm8zSXBSZjdyMEQ0a3V2OWU1RG82ZWVhbU5ZUzZBNw?oc=5",
-      "source": "AajTak Bangla",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T09:19:24+00:00",
-      "publishedTimestamp": 1798535964
-    },
-    {
-      "id": "598f16deb1b2",
-      "title": "বড় ইনিংসের স্বার্থে বাইরের বল ছাড়তেই হয়..., গম্ভীরের কটাক্ষের জবাব হর্ষ ভোগলের",
-      "summary": "Sangbad Pratidin",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcXpLRTRNNnNadDRUQVdka0NsZExMM2YweHhmNE82SWIxLXdCR1pZaFRRQ1lRRUJ0WXVIOEc2eXY4aFdGLTBCT1Q0RmFBbVh0dlFGM3prN0VDcUp5eTJHcEZBckd3MUtrUTRhMWZlcXg5d3ozOHBIb2p3MEdNZnNwTmJlcUVPbC1MeXJxaHNGVjJFUktPbnphblpqWU4zUlJKUnhMUWxjZlVoN2c1WHNVZERSN2FVeVVQelJWSXVzazBQeFVkNnV3el9CbWJtMmczNkpUcnpjSlRvTGvSAeMBQVVfeXFMTzFnbDRnRndMTjhheE04dGhBdk84SlhQc2dhb2k0Y0h5Slc1REtoUDZNQjdQSHJGa3FublVIZHBLR3UyMXBFaTZIalVqUW1STkpzR0RPeTZqQnFCaF9QX2s2azdxanN2YWJPR0Fsb0tULVA3RDNxcmVQU1ZZQnNRUXczVHRlQ0huRFJGTUNSWjdkZVpUcXdoMFVYZlN5djJNWUNzYjV1bDZ0RVVBRVhVeUpkU2lOcTJiZzNWaFdVaFlJbFJMbldrRWQ2UU1EbWMyQjBJWnFnclFhVlhOQ1FoMkZfc1U?oc=5",
-      "source": "সংবাদ প্রতিদিন",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T09:18:39+00:00",
-      "publishedTimestamp": 1798535919
-    },
-    {
-      "id": "d6e72de22e90",
-      "title": "India T20I Record 2026: এক বছরে ২৯টি জয়, টি-টোয়েন্টি ক্রিকেটে নতুন ইতিহাস রচনা করল ভারত",
-      "summary": "Asianet News Bangla শ্রীলঙ্কাকে চুনকাম করে নজির ভারতের, বছরের শেষ টি-টোয়েন্টিতে জিতে নিজেদেরই রেকর্ড ভাঙলেন শ্রেয়সেরা Anandabazar Patrika IND vs SL: সপ্তাহান্তে পুণেতে শুধু লঙ্ক...",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbTItTk05Z19GSXJBNzRLTmtud3UyX0g3ZlA2WXBJX3J0SksyRXdjdUQ5Q1pKekNPMFk1MlN3YTRUYjBvWHhQSlR2VEc4TVFQdGlPVFNiczNJR0pSeDl6RldQYUxqaHdSVTM3NFJ0Z28zclgwZ1BhMjdFUmdfQmdBUG9LYk5yaEVZeVB4cVU4WUstZndNaWRuNGNqOUxMTVJYTU5kU3Zjd21qdi1JUDNWR1JNUXgxamF4bWhBRjVZYTY4U0FPbVA5UHZwaTZIYzNFSDYyODRiSXVzVDhrWTBvTkJ6ek9xdG9Pc2pWQUdvYVk4S1ZSemp6NWQ2SdIBgAJBVV95cUxQMWtzWVlEMUZqMU5US1VKNmZ4bjFjQzhoRkhWOXdESVl0V1NxcVJyUGQzVl9NREIyai12WXJ6QzU5Wkltb3BLWFNDYlloZV9lTWo5MUQxN3VwX2NRNWFTOG9PRzBPcER4RGN5Ym1BcWlBdXlVWGZmajFPLXBWSXplNDZHcFJ3UURvRGRvdVFKaXBTVEhMYW82OVNQR1ZTYURubmNTVXdXRlZmenZZSWNPc1k5bl82MnVXQXB5LS1Ud0xscnVWcFRjYWh1djRndnlqV0lCdm1LSURoRHNGSDlXVWxFN0VSaVFNaUdTa3pfYmRtdHdsWXdnb3ZIaXd6OC1p?oc=5",
-      "source": "Asianet News Bangla",
-      "category": "sports",
-      "image": "",
-      "publishedAt": "2026-12-29T09:11:23+00:00",
-      "publishedTimestamp": 1798535483
-    },
-    {
-      "id": "162087c0fe58",
-      "title": "শামি রাজনীতিতে যোগ দিতেই কংগ্রেসের 'দুয়ারে' হাসিন জাহান, স্বামীর বিরুদ্ধে ভোটে লড়ছেন?",
-      "summary": "AajTak Bangla রাজনীতির ময়দানে যুদ্ধ শুরু শামির! বিচ্ছিন্না স্ত্রী হাসিনকে টেনে আক্রমণ বিরোধীদের, একহাত নিলেন ক্রিকেটার Anandabazar Patrika কেউ যুদ্ধের ময়দান, কেউ ক্ষমতার অলিন্দ...",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUmR2X2JmVjdXS3h0MXVwU1kxZkpqLXYwd3ExbUdHNllaM2JTekNkd2JHREdOdkhEWUlUV2xQdzExNV9EVGJrQkJzVFJYNldPMGFzSTFyV3BaYi1CbExZdktyT3VIZlB3QlhrU1dpb3RCZUtHeVNieXZFb0xVTVdaVWNVQjZBcXBuVDFoUkl5V0kxd1lQQVBPOGNlb0RVcEowTldjNTZWQ0NPUkxmUDBib3Z3OVpobDlxek5lZE1sZG9LRGJSUDVQY0NoOWtRZ0JrWkxTcE4xQi1oUTk1N1dxa0l3dHnSAeoBQVVfeXFMTkJjX0Z2Z0lyZnRvUl9DaDZoMVJJMlNZOWxvZ2dJcnpGVkc1ZkxmY2Z0QXhrMTIxU2hObWFiODhuczVkaElTZ09HbzF1dzNTYzBwNnU2ekdzYXhxdW9QUDBkMTR0TVJ3MzVKa2ZsX0pXUUV5UHZWV3p6cUxrOHA3bFp6ck9xN2hqNWVzcFJpNUFFZjFMb1BoTFRNT3c5bjRrMFNILTZFVWttM185d3MxUW5fVUN3MThuMC1zbUxGMkk4Rk9FcldNS3ZvNGRZaVBIdDFaWktHMXJFNWx1WHJSUW5tYjJWOER5TjhR?oc=5",
-      "source": "AajTak Bangla",
-      "category": "india",
-      "image": "",
-      "publishedAt": "2026-12-29T08:48:44+00:00",
-      "publishedTimestamp": 1798534124
-    },
-    {
-      "id": "286ae64e2027",
-      "title": "বাজেট প্রাইসে ভারতে লঞ্চ হবে Vivo T6 5G ! স্পেসিফিকেশন সম্পর্কে কী কী জানা যাচ্ছে ?",
-      "summary": "ETV Bharat 6500mAh ব্যাটারি সহ আসবে Vivo এর সস্তা 5G স্মার্টফোন, Flipkart থেকে হবে বিক্রি Digit ১৫ হাজার mAh ব্যাটারির নতুন স্মার্টফোন তৈরিতে কাজ করছে Vivo ZoomBangla",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZHdtbVhPSWZJaXQySlMzUTdFdnNjdGRtdXlsZUxnUGNaaHJCZUpnaU5qRVRrbHlNRWFJUVVvbEx5Qy1FNjVUN3N3RjFWSjVnVHhidFVpWU13Qzl3d2xQMkdhazZ6OWhEMWt5YTJ2cHc3Y0JNekI3OXpzX25GUnVpeERvcm4xV05uXzQ2Zms1bjVndnRFY0RBTUtDRUk0RVZCVlBTb2R3RWg1X3p2OVk1bNIBtgFBVV95cUxNckFia2RpODFIb3ZBSmtEQnNrWGVmYUNSZGgzT29mMzl1SVpjZ2IxS1FhNTNOMlBKS09hd0pKZnJPdnpwZi1VM3JWRGF4MVowNllTbWh5YkJMZDZ0a0Jkc0FYUHdUV1BCb1pXMi1IYlAwZTZobldPN3hfUDdIOUlZVGY5RDhBWEhORE5jb0tSMVp0QVlOTHlJeWlRZ01ycDFsbS1HdG05bm1FTllOZzlWeG02cEhBdw?oc=5",
-      "source": "ETV Bharat",
-      "category": "business-tech",
-      "image": "",
-      "publishedAt": "2026-12-29T08:45:21+00:00",
-      "publishedTimestamp": 1798533921
-    },
-    {
-      "id": "69640044fc73",
-      "title": "অস্ট্রেলিয়া শিবিরে হল কী? বাকি দলের থেকে দূরত্ব দু’জনের, মেলালেন না হাত, তৃতীয় টেস্টে জয়ের গন্ধ পাচ্ছে নিউ জ়িল্যান্ড",
-      "summary": "Anandabazar Patrika বক্সিং ডে টেস্টে অজিদের লড়াইয়ে রাখলেন স্মিথ Bartaman Patrika ৭ বছর ধরে কাচেননি! এমসিজিতে সেঞ্চুরি করে সেই আধোয়া তোয়ালে ওড়ালেন এই কিউয়ি ব্যাটার TheWall WHO-...",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGQ4YzNHTVk0M3F2b1ByTHlMeVlXWFFNc0NmbXduZmZFd212ck83Y1REc0NMZzdQY1FOTmZhS0QtRXNBN2hjTy0yQTNvc3hyVk9vZkpjN1hOQkoyZDhvbUtnUXhkVklxY2t6NXZmS0x4cnlIdXhaSHY3RlJ1OGFQeDBINUtLMjQxRHFCZmpyQ0x2TlVncGtPVTR0VzZJdDJBdzFCWjVwVXh2MUhPVlNTeWJiYjE3MC0tM1d2c29yZEptdm92bDRabU5pYUF2UmZlTldYZFpXbkE0X3ZFOHZNT3g2Nlpnd09kTGfSAe8BQVVfeXFMT2RKQ1dMNkNDdGxYSHdwWnN2aXgwVzczdjRfQ1M2bFNDT0pKd0Q4RUxZUExjTmpST2xBUlFZS1NVUXRXUlM0QUlNQjJvOURHdVBKb2JGMFpfUEc0V1BWM1lWNFlPc2ZWYjg4THN2bENKOHhUQ05SUmJFTTZvMHZYRm5qN1FXeTNrQUtrWjVFakZDZ2o5QkRwZ3NUSFVBRklGaFA0OHRZczdmemZOWVVaWWE5TE14LUpDM1lDRFY0bDZaQWpnM1BfOC1YOWdxSWVnMEQzdmNFc0NMWGxKSENMMU1QbVRvUnRSOHdLM0toemM?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "sports",
-      "image": "",
-      "publishedAt": "2026-12-29T08:42:24+00:00",
-      "publishedTimestamp": 1798533744
-    },
-    {
-      "id": "10144e81b12c",
-      "title": "Bangladesh Clash: অগ্নিগর্ভ বাংলাদেশ... হাসিনার প্রত্যাবর্তন ঘিরে রক্তক্ষয়ী সংঘর্ষে প্রাণ গেল ১৭ জনের",
-      "summary": "News18 Bengali এ বার জেলায় জেলায় আওয়ামী লীগ দফতরে ঢুকে মার, ভাঙচুর, অগ্নিসংযোগ! বাংলাদেশ জুড়ে দু’দিনে হিংসায় নিহত অন্তত ১৭ Anandabazar Patrika কালনা সেতুতে বিজিবির হত্যাযজ্ঞ! স...",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU012MmdkWUJIanZoeXA2amJ2ZzY2YVdmQWNGeW8tTUpUSWx5LXE1LXh3TGtQcUxMcDhiX2JLMExWMVhWWjB3SlZXX1dELVhMV2otV294WklPYkNrNlFuSW9VTW1sUmVfa1lBcHNYTGJTb0RieWNvSFdBNk5ZdTFBbXlaT1FHN1pTRXlmVlBiM1VSakhiT1NhWGpFYTdvRWVIQ0MtQzhFeXhDNXY1SWJWRg?oc=5",
-      "source": "News18 Bengali",
-      "category": "world",
-      "image": "",
-      "publishedAt": "2026-12-29T08:15:00+00:00",
-      "publishedTimestamp": 1798532100
-    },
-    {
-      "id": "f8da26dd82a7",
-      "title": "মোহনবাগান কোচ পানোসকে বাদ দিয়ে Petr Kratky নিয়োগ, 4 ম্যাচ জয়হীন থাকার পর সিদ্ধান্ত",
-      "summary": "懂球帝 Google News-এ আরও শিরোনাম ও মতামত দেখুন",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KeWtDYVRFQUc0ZHpyalRGSHRVRlk0Ul9SYmtqaUFJQi1rWEFKN0xtVDh6M0JZZTNsek9VQWI0Q3ZjUU5PZWNTOTQ0VzN3d3M?oc=5",
-      "source": "懂球帝",
-      "category": "sports",
-      "image": "",
-      "publishedAt": "2026-12-29T08:06:00+00:00",
-      "publishedTimestamp": 1798531560
-    },
-    {
-      "id": "7ec42f5d784f",
-      "title": "সন্ত্রাসী কার্যকলাপ ও অস্ত্র আইনে গ্রেপ্তার মাশরাফি, পালটা আওয়ামি লিগ বলল, অমানবিক ও অসভ্যতা",
-      "summary": "Sangbad Pratidin",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX1hWMUUwNTBsVWlPMDR6ZjFrbFBwbkFMMXhiS0hEMHJIYnk2dHl6ZjM0RFVGV2prT21ERm5YeGh1TzFDSmswZEUzcnVHc1pzWkVVTlBVUzI0TUFHY0hBZTBSeTBHbzUtV0owbWRUcElYSzU2RVE4TDVwZnNjX0M0SFlvSWZobkhLdGoxMEZEYmpQN3oyS0xEZnZZNE1LdGRKNVhJb21CSlBxR01JMEhuVm9ndEplUXZhZW1ySzJiTnpPLXJwMkw3dml4Q20tbmp6bmpGVtIB3AFBVV95cUxNN1JScDlQOVNrWmh4YU5kVmFzTGEtdklNWVBRY1FwUkp5SGd6UVlCWXhyT0pGc0JseVZla0VubG1UWWtRUjN2VmhkTnJsWmtDUjViUEdBTlo2a0FqeU02R2dMUWQtSTZxMkZmRmlTM0VhcVNrTTZzZWdiMW40YVJLODlWZkM1VTBKNEtlZzBKRm8xOWZVSjlPVFJ3ZmI5akFPWEdqZmFlSVZySXVQeE9YQ3czck4yVHBGZ0JVU3AtYVhSQXRYVHlNLWRqQ25JYmZUOXBQTUpJV1lvSHpf?oc=5",
-      "source": "সংবাদ প্রতিদিন",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T07:52:59+00:00",
-      "publishedTimestamp": 1798530779
-    },
-    {
-      "id": "8a0a94af84f1",
-      "title": "Firhad Hakim: পুরনিয়োগ দুর্নীতি মামলায় ফিরহাদ হাকিমকে তলব, সিবিআই দফতরে হাজিরা প্রাক্তন মেয়রের",
-      "summary": "News18 Bengali থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOE14eEJOTTJpRjk1MlYxZWh6WkRsSUJSWHB0ZGFPYUd2aTJTWVVONmx0WlJiOTBCbWNDTGRVdzRSWVR5ZWkxSFp1VGZYa085eFBXZWRYaW1HaGEwMlhReDM5QmdwR2xMbkJQTmZDZzRoRkdiNDdyT0NLejVkV01OWWxRSHhXYTFiVG5ZSlZ0cWVzbWZlSUtpdXgwVVh6UXZDWnY5bXBqS0MyNFQ3Rkl3MzA3WjdUQm4xY09FdWh6VVVxenJOaGhSU1l0dw?oc=5",
-      "source": "News18 Bengali",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T07:21:00+00:00",
-      "publishedTimestamp": 1798528860
-    },
-    {
-      "id": "8028c0c32aca",
-      "title": "শাহরুখের সঙ্গে স্কুলজীবনের বন্ধুত্ব, তাঁর ছেলেকে শুভেচ্ছা বার্তা! কীভাবে মিলল দুই প্রজন্মের যোগসূত্র?",
-      "summary": "Indian Express Bengali থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTjJxYzROV2hMblFKMTRkeWZIdW4xc2l5RHJrcExsY3E4T1QwYlZTUmNSdWNlWVlmeE1xcTJiTk44M05pRXpmRzRnTnc1Z3JscGhvcGNsdVJHcDhqZW5Sc1dua2phVDVtVVVYcWF3Nnduc0RMMllwVWt5eG93M0ZMR0JXcmZwSGhDdW9ZV1djaW0wZ3cwMVpZNllZNmxHRkFLUXowNXR3ZjNjem5BUzFpUm5yTGFDci1BY0hIMU1GNlZQUFNh0gHEAUFVX3lxTE9OMnFjNE5XaExuUUoxNGR5Zkh1bjFzaXlEcmtwTGxjcThPVDBiVlNSY1J1Y2VZWWZ4TXFxMmJOTjgzTmlFemZHNGdOdzVncmxwaG9wY2x1UkdwOGplblJzV25ramFUNW1VVVhxYXc2d25zREwyWXBVa3l4b3czRkxHQldyZnBIaEN1b1lXV2NpbTBndzAxWlk2WVk2bEdGQUtRejA1dHdmM2N6bkFTMWlSbnJMYUNyLUFjSEgxTUY2VlBQU2E?oc=5",
-      "source": "Indian Express Bengali",
-      "category": "entertainment",
-      "image": "",
-      "publishedAt": "2026-12-29T07:15:37+00:00",
-      "publishedTimestamp": 1798528537
-    },
-    {
-      "id": "52bc7ff98ac3",
-      "title": "সিবিআই দফতরে হাজিরা ফিরহাদ হাকিমের! পুরনিয়োগ দুর্নীতিতে তলব করা হয়েছে কলকাতার প্রাক্তন মেয়রকে",
-      "summary": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlpdTh3dnZqM2pKb0UxWjZ0bzl3a1dzVFhCWTJOV2VRd2lWMjQ0aDhGV0kxbHc4MUxDbkJKQV8tMnQtRUJSakl0Y2VPY3p5dTJaQ0ZmMkg1NGFXeUVqZVEtN2cyejBXNEJhV0swbk1qSFE1bEZ3S0thMGNpak1rRy1xZGV4YXE1b0cwMk40ZXYxcDAxa1NLaVVMTDhqX1lBX3VSVWp4LV9MYWhTWFJ2UkJnaXNFWW8wYjZFU2gyWWVDOHNqZ1HSAcsBQVVfeXFMTU5Yb0ZUelpia2ZWSlNXbHZoWVdVanpFNkRTMHJyNG16cEthS1p0bWt4S0xkQlNOZDdMdjVNT2ZpSGpMLUprbF9aMVp5Rkh0Q1Z6RDV0R3FWOVFwQ3o0eDZCTU5rRUxZb1ljdTFuUnR1QjlhQXhZY3dKaVVkT2RNdy1TSlhwN01iLUczOVFGcGhkaUZoRU1KcDFNQXY3MGtScGJyeXRzSEk5MjNrMFphN1UxUWFfMmdWaDBCQ1FTOWY0cjlXbFNNYWRCUkk?oc=5",
-      "source": "আনন্দবাজার",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T06:54:58+00:00",
-      "publishedTimestamp": 1798527298
-    },
-    {
-      "id": "95ea462c092b",
-      "title": "সেন্টার অফ এক্সেলেন্স তকমা পাচ্ছে রাজ্য সাঁতার অ্যাকাডেমি, খেলো ইন্ডিয়ার উন্নয়নে কয়েক কোটির সাহায্য",
-      "summary": "Sangbad Pratidin",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc3BWUXQ0X2tFUkc2STg2QWYxbkc4WlpscG5FQWZpVDNzQ0NZSDYyOXdETENuWUlLT2pwbHlXekRxZTBRT2pIcUJMN0JsVU5lV09wVGdQNVZaZ1R0VDAzS21iUkVOMFJUUzRHZnNUVnlvdEJ6WmY0Qzd4NFVRN29oMm9qSW1KbW5rbjNBUURCd010Q2t3MFM0SlV5U3MtTHRPYUNvV1A1Z1h5SkVBRzhqYjNCRmxOUWpqR080cVFqbTVjT2hLc1JLTTJHNDFvWUwxQ1Q0U1BSNlRtQdIB4gFBVV95cUxNXzdVOWRjMDBzUkJ5MGItM2tOZUhkSnRsNy14NFViWVo3WW1DMFhOVGtTZ0EtalFCendMeWZXT1VPUkpDQTVwWk5PNDA2X3ZvWU1OS2lRRUR1ekswVXhmSUN3X2N0cXlYZTYwbXdsb0dKX2JPUnNsX1lUdjFXT1VRVU9UZW4wbjFuNFR6c2lzY2piVml2b2luLUpPbmJPTHk0MlJEU3hjdUVvT2lZVE5oc1VGWEZiNzVNQzBJZmVJdU1iSEV1U3JGNnZFbmNZMXR3WGdoMmhaMVlDeVp3clpSYnlB?oc=5",
-      "source": "সংবাদ প্রতিদিন",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T06:47:40+00:00",
-      "publishedTimestamp": 1798526860
-    },
-    {
-      "id": "f0f817ef855c",
-      "title": "বিজেপি নেতাদের চাপে বন্ধ হলো ভাঙড় বইমেলা",
-      "summary": "এই সময় থেকে প্রকাশিত সর্বশেষ প্রতিবেদন — বিস্তারিত পড়তে মূল সংবাদপত্রে যান।",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1U5cW5ncWRPMy1QRGY1eDJ3VUpKVmUzVDU3OGFubk5aNmV1QVNPV09vY3JBTGM0OU9tM2JYaVFkYm5VU0MzNzhUTnN3UDRlTjJua0pOQVNMTi1wZlhNRVJFU2pGQlZDTnRGM2VDS1d6QWVkYmVfUjFEV24xLU9kYloxREVUajYxUVVsXy1rRkRxaFY1UE5RMFBhMDdaQ015c01NNjhIdTBEZ1puZDBWa0xqc1phazBtVDM2WWlrdWdHVXFsZFN4Rk82d3RFTDQ1VzlZanFpSHJxTWd3VmFiMklrTnnSAfIBQVVfeXFMT2UySlFVTUNiWk9KWTN4Z1VMa3lmYm9rWE9sZWlrTHAxMkNXVTc2dUJfSExlSWNxWjUySGt6aGhHR3dWMHRiZHdQRFRNU19OYjc5Ml9xVXZlWlR0Q1ItV0h6SUpLeTVBc3J1cE81R242b0pfYW5pdVRFT3dEZzJqaXYtWmFkTGlYUFpqd2MtYmtBLXFmV2Ewa2xQM3AydnFyb0hLdW1fVFk3MlNITHNHa1ExMkRHeXFzQzd3cG9wQlNfRWh4dmxRekhfRWZxdWZCbXc5MWl3a1ktem5qYUJwVnFaUVRPdHNJTzhvLXJSN3BaZ1E?oc=5",
-      "source": "এই সময়",
-      "category": "west-bengal",
-      "image": "",
-      "publishedAt": "2026-12-29T06:42:37+00:00",
-      "publishedTimestamp": 1798526557
     }
   ]
 }
